@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "c385fa00ddd3a10fd479756a",
-      "ts": 1794185560.9026809,
-      "date": "2026-11-09",
-      "title": "Россия нанесла более 40 ударов по Днепропетровской области и атаковала спасателей в Камышевахе",
-      "source": "DW.com",
-      "topic": "События"
-    },
-    {
-      "id": "3f450ef4e471e7e889a943af",
-      "ts": 1794185563.4818861,
-      "date": "2026-11-09",
-      "title": "Атаки ВСУ на НПЗ в РФ: цели ударов и их последствия",
-      "source": "DW.com",
-      "topic": "События"
-    },
-    {
       "id": "f93ca4c8e527c3a0194ee12f",
       "ts": 1794210348.3042831,
       "date": "2026-11-09",
@@ -16373,6 +16357,16 @@
       "original_title": "Кушнер рассказал об обсуждении с Ушаковым переговоров России с Европой",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkVng4OExGR1l2X3BsWnlEVTlLSzZxcXc1eWZaT1dXU2tOZFBXeGI2S1Jjem1WSzQ3NGx1M0RsN1NtanZvSU80dGtfS0F1dWJ5RFNlOFhYRWdVZWx1STNaU2Z0VmJndXg5RU43YVlRR0Q?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "65cf8bb0b743a068fd92890b",
+      "ts": 1796777774.1721375,
+      "date": "2026-12-09",
+      "title": "Дегтярев возмутился выдворением российских керлингистов из Финляндии",
+      "source": "РБК",
+      "original_title": "Дегтярев возмутился выдворением российских керлингистов из Финляндии",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44TjRDbXBJSkw2UGdmbzZKUzNuN2c0WWxTRHVsLUtXX25faTl6aHhMM0NucUxDdW1QT1hvX3hkRF9ndzllbTY4dF9CRkJiU05iRTFzbkl4bXQzbmhVQnVRR0xWT25PakR4QzZFYtIBd0FVX3lxTE5uWDA0bEJTNzBQbEd1TG5sci1LWE1GMkNWRUVnOW1WamlKRFdUUkVkVDd6eGticTF0YkxvT0NNZ1Q0RFFYYUdJclBNSV81clZ2SjdKcEU0akMzT1ZFUkozdmdFV2d3d1RGT3g3MVQ0YjZadmVrWEI0?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-08"
