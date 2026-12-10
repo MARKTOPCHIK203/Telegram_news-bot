@@ -1,30 +1,6 @@
 {
   "posts": [
     {
-      "id": "339a63fe5534d9db190b41b5",
-      "ts": 1794317832.2786646,
-      "date": "2026-11-10",
-      "title": "Лавров не исключил ударов Украины по союзникам России в ОДКБ",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
-      "id": "b33a5f3fb48b34cae5da837f",
-      "ts": 1794317833.2457173,
-      "date": "2026-11-10",
-      "title": "На переговоры в Абу-Даби приехал офицер ФСБ Дмитрий Минаев. Украина обвиняла его в попытке покушения на Кирилла Буданова (он тоже участвует в переговорах)",
-      "source": "Медуза",
-      "topic": "Дипломатия"
-    },
-    {
-      "id": "f6ff269a637e330f891f127f",
-      "ts": 1794317834.6954186,
-      "date": "2026-11-10",
-      "title": "Финляндия планирует запретить въезд всем российским спортсменам",
-      "source": "Русская служба The Moscow Times",
-      "topic": "События"
-    },
-    {
       "id": "cc8b0f960e00fdc81dc88c10",
       "ts": 1794318109.3180292,
       "date": "2026-11-10",
@@ -16588,6 +16564,16 @@
       "source": "РБК",
       "original_title": "Путин объяснил действия по подрыву украинской экономики",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHFhOG5sSTJHYlJDQjBYYjgxWFB5OTJuWHV5RmVaOU9QN195M0lMdXhyOVRpcTdtOVhmLWpOQTB5TnhCd0trUldJOWo1SXZTem5xNjdnSzhYTnBmaHRFUjNZejAtY3d5b3laa1Bwb0JNU1doaVpVU1dINkpwb20xYXlIZ9IBe0FVX3lxTE5KQmJHQlVjNGgtVkNjODliZkN3QmJBOERiOEdIdmdGcjl4MHdJWVdFMTE1YUdVNmZaM0R3SElfMmVybWtCU3ZnRWJMVzdGRVlMTVVIRUdNWkI3c0poS1AyckprNkVFSzVOSy1kQjRpN3JBTDJBaTBBTnRwbw?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "f6b2379e5b41db66be09026d",
+      "ts": 1796909948.4557,
+      "date": "2026-12-10",
+      "title": "Путин объяснил удары России по объектам на Украине",
+      "source": "РБК",
+      "original_title": "Путин объяснил удары России по объектам на Украине",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZ3lIX1RsdUZPalg3VG5EVGxDTEhCN2V3VGNNOHprTkk0R29KMThkQWV3eU5pQkV4Ti13M2FCN2dZYTdPcWNOcTlBeVhUeENqdWg2d0I4My0tTGhrRUpPT1ZfUEtmenExNzFYTTBZaWLSAXtBVV95cUxOSkJiR0JVYzRoLVZDYzg5YmZDd0JiQThEYjhHSHZnRnI5eDB3SVlXRTExNWFHVTZmWjNEd0hJXzJlcm1rQlN2Z0ViTFc3RkVZTE1VSEVHTVpCN3NKaEtQMnJKazZFRUs1TkstZEI0aTdyQUwyQWkwQU50cG8?oc=5",
       "topic": "События"
     }
   ],
