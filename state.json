@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "6336d461e89f876dfb151172",
-      "ts": 1794369175.827771,
-      "date": "2026-11-11",
-      "title": "Страны G7 обсудили с Украиной усиление ПВО и санкции против теневого флота РФ",
-      "source": "РБК-Україна",
-      "topic": "Международные события"
-    },
-    {
-      "id": "740b13cdc92117d591812f78",
-      "ts": 1794369176.6869178,
-      "date": "2026-11-11",
-      "title": "Трамп увидел шанс прорыва в урегулировании на переговорах в Абу-Даби",
-      "source": "РБК",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "9310c1f293f5078669349ac3",
       "ts": 1794369717.7106926,
       "date": "2026-11-11",
@@ -15783,6 +15767,26 @@
       "original_title": "Макрон анонсировал заседание коалиции по помощи Украине с ПВО",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ld29XcFF6WTZZZk1LRjdoR3RUNHdGVGNXSlRnYS11b1Qzb1ZzbjA1MjdtTU9ibkhQektpY2FucFhSQmJwNktsdHZ6akNxUmlvTzFWTjNhSjJkQk9vZnhHVnhRWWJKRkhmREJaMDBzM1hqRzNjUXFJedIBcEFVX3lxTFBRNDM1eGhfMlFiVFdKVDdMYkhXbnhROWwtbUdUWUVLcFM0RGJDNDB4alB6SGg1aWMzbVlHWWY2YW9QZjdKUmM3R21BSHdUd1BnX2RqdkNmbXhzLXozbmR2eUNaVm05eld3bkQ0TjZjWVI?oc=5",
       "topic": "Международные события"
+    },
+    {
+      "id": "c41564363c8f0fbe0b000ea7",
+      "ts": 1796961618.101892,
+      "date": "2026-12-11",
+      "title": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+      "source": "BBC News Русская служба",
+      "original_title": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+      "link": "https://www.bbc.com/russian/articles/cmx20j7zlwx2o?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
+    },
+    {
+      "id": "b2a05661538c123d1cbe033b",
+      "ts": 1796961618.8013186,
+      "date": "2026-12-11",
+      "title": "Окончание войны, «зумеры», забытый гимн: о чем была «прямая линия» Путина",
+      "source": "BBC News Русская служба",
+      "original_title": "Окончание войны, «зумеры», забытый гимн: о чем была «прямая линия» Путина",
+      "link": "https://www.bbc.com/russian/podcasts/p076qqzl/p0psjz8m?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-10"
