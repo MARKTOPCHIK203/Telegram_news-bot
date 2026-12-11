@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "d1eed8d138b7131f533471e0",
-      "ts": 1794382850.7660081,
-      "date": "2026-11-11",
-      "title": "МИД: Киев при поддержке Запада не гнушается террористических методов",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
-      "id": "4125a1f355f1a70e3aadbc72",
-      "ts": 1794382851.7693138,
-      "date": "2026-11-11",
-      "title": "Овечкин ответил на вопрос о своей пропагандистской роли в политике России",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "6d9dd84af5f03c2141515144",
       "ts": 1794383123.9734612,
       "date": "2026-11-11",
@@ -15332,6 +15316,16 @@
       "source": "РБК",
       "original_title": "Минобороны: российские силы ПВО за минувшую ночь уничтожили 482 украинских беспилотника",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MbzdYX0hhUE82a09BS2hxUzJDS2JUNkhpeG84V3lHTlFaeVlzY2liSVRqUEJmM1lxZkNLZDVzU0pUbExKMXRXVE9fenRRa1NDTlBLZ3hTUF9OY2Y4ZXhHaXJ1RVcwMy1hZlYzSkRQYnZ5QkhUQzQ4Yg?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "561c671d5b636c367d8c2d14",
+      "ts": 1796975090.9216976,
+      "date": "2026-12-11",
+      "title": "Силы ПВО за ночь уничтожили 482 украинских беспилотника",
+      "source": "РБК",
+      "original_title": "Силы ПВО за ночь уничтожили 482 украинских беспилотника",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tMUVuM3JESC1vS2RXM0FBQmhPbHZzNU1WQk50VWlMdEZMemt2UUZtNlVsUHhpNFkzaHRXOERKdFFlZ0FuaFhLZ1B3Mk02QmVCZzhncUJhN0VxQTN5d0FtakhuYmx0QdIBcEFVX3lxTFBfVUdqdGN5Rm1sb2NjdFNMMHZYQUVENUc0b19jMHAxaTlJbEJMd0h0ajdXQy1BZUd4RmR6RWRxaHd0ZlB3MS1yN3BuTHMzMkxhZE9LVlRCVFA1TlZpc0EtWDNGbnVsbjUxN1FLenNpNmQ?oc=5",
       "topic": "События"
     }
   ],
