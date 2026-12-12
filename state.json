@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "4ea40d3b8f591d227c5d82b2",
-      "ts": 1794471091.8740199,
-      "date": "2026-11-12",
-      "title": "Аналитики описали сценарий войны России с НАТО в 2030 году. Он начинается со смерти Путина и заканчивается вторжением в Эстонию",
-      "source": "Медуза",
-      "topic": "События"
-    },
-    {
       "id": "7a63cb063e275c6a97f003a4",
       "ts": 1794471360.3153396,
       "date": "2026-11-12",
@@ -14848,6 +14840,16 @@
       "source": "РБК",
       "original_title": "ВС России атаковали дата-центр «Укртелекома»",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05ZF84SS1WWXhRcTRkdkkzdnlaSDA2Z1AxSU90QmNoY3JMcHJrc0JpalZKQkNpRXBPSExlNWNGdTViOTQyVG5Db0VJQnJfRFg4RDZyTGx3TUJBX3BqU082STZvNzVVd9IBcEFVX3lxTE9NWk5YWVRKNGZUbTU5Zm1sdjZqMkt2OUZIZk9qd2hNZDlZWVVrYkl3bS1XNXNlUnBYb2IwM3VSMXQ0YWh0OTQwMWZXWlNWcFJSVElRRDUwNzR1dy1TVUIxLVVjZjM4Mi11TGdGdExCMHI?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "b6ccb972c707334fcf57207e",
+      "ts": 1797063197.0036771,
+      "date": "2026-12-12",
+      "title": "Миляев сообщил об уничтожении 88 дронов над Тульской областью",
+      "source": "РБК",
+      "original_title": "Миляев сообщил об уничтожении 88 дронов над Тульской областью",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uV0xtUERtWkNPdWc2M3JJbWNxaHpoY01zOXdDQ2FCbFRjNFFGS2FINlRfUk5HbWx3UjB0S1VVSXAzdkdIUjJ5VDlCdG5UVjg1dS0yQUhtWHlBbWFLNUtpT3B2bHZLd9IBcEFVX3lxTE5kOC1mNDBMd1Rtd0hibTRDWUgtaVpDWnZYc0IxeXY3NlI3WkE3UkFIb2l4eUNTbkp0bGJJVjk3ZWlST1JEQ1JZUklJbFZWendIUElQSlJnd2tzdHBUSHFrMjhfYjlRbmRtTFRhTU1CYjM?oc=5",
       "topic": "События"
     }
   ],
