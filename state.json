@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "6981b2321159b9f68958639b",
-      "ts": 1794477563.0926602,
-      "date": "2026-11-12",
-      "title": "Рябков заявил о возможном откате из-за подключения европейцев к переговорам по Украине",
-      "source": "Интерфакс",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "8b21b1d39f4074dff04ee096",
       "ts": 1794477828.635867,
       "date": "2026-11-12",
@@ -14660,6 +14652,16 @@
       "source": "РБК",
       "original_title": "Президент Латвии уточнил слова о «переломном моменте» на Украине",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5reE53T1JKb1NZbmQxNGpqNVJlU3pNc1VKRThxRGlTUE50bEhrMDhhdXhDcm5lRFdDNnkxbWNNRkh4enh5NnQ4Q3NFaGhpLURHWm1HVXo2dXg0MjhGYUxMQVA0Zzg2LURsUjhKakd5aFTSAXtBVV95cUxOOXdXVkFseGgwRlpBM1A1d0Fva0tRN093WEtlX1ZvZFhlazd4aTdDMkF3dzEtZUNJM3Q3RndhVThNdGRJdnRsTEFCX2FfQnJpdTBXbl9TOGVmSXc2TDBTNnJXa3dtNEE0dFh6MmlkYzBJVWdIeWczQjQ5VWs?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "aa8e977808b6e63a194b204a",
+      "ts": 1797069719.4872212,
+      "date": "2026-12-12",
+      "title": "На Украине назвали подозреваемого во взрыве в центре Киева",
+      "source": "РБК",
+      "original_title": "На Украине назвали подозреваемого во взрыве в центре Киева",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mdEFzOG9GUFNwbWRzZ0RWVk5pZ3dyVXZTckZLeGhZUzhvQVNvb2w5VWRKbVh1OGZSXzZoYllLSDNsUmh6cXlpTk9Md3Y3bjEwTUt1RjlGVWhQcGJFRWcteE9UTmJvQUdKQkoxMGxrVWVQZE1XYUxlTtIBcEFVX3lxTE1YemdPSlZtZ19MLU9uempLdUZycmRtZGNvWDFzOHFhRW90dW40blE0UW5lVFp1T21lajBMcy1mb0NLRHRRcUpXZEdTWDE0aDB3LWFYay1iU3lEMGl2Njh5LVBjakgxa29MOFJaV21sUi0?oc=5",
       "topic": "События"
     }
   ],
