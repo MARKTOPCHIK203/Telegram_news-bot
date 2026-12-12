@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "5bb9cd1b4237ecb5022506e8",
-      "ts": 1794496804.7884846,
-      "date": "2026-11-12",
-      "title": "В Петербурге при взрыве автомобиля погиб российский военный — судя по всему, в звании полковника (никаких других надежных деталей нет). Три месяца назад в том же самом районе взорвали машину еще одного российского военного",
-      "source": "Медуза",
-      "topic": "События"
-    },
-    {
       "id": "894fee885bc4d78681d977d2",
       "ts": 1794497608.9673676,
       "date": "2026-11-12",
@@ -14143,6 +14135,16 @@
       "original_title": "Минобороны сообщило об ударе по электроподстанции «Киевская»",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FcmhnLXB4b0VTZHJmakYyUjh5SjNkYmNVZ3laVUprdHVVcjNFUXlOV1FFQTJ4VnBLNDlaLXdyNHdpUldIY1pXRmhJYkVLSjBHRFhvVVZNVXBEdDE1UFRkLTJMUXBkZ9IBcEFVX3lxTE91aHhnR2pnVHUwQ1ZjMXlQeGpnbmNHb1QzX1Y0WVVPNXp5dmRhWXBIWHRuODFzcDViZE5EMUVQczVad0JaRU82T0YwM0x0NnhmcFNFLVBTUU15RXJCT056d0JaYTlUU3UzWFpTVHoteXI?oc=5",
       "topic": "Энергетика"
+    },
+    {
+      "id": "3a135d417a93dd343b01d3a9",
+      "ts": 1797089088.1560094,
+      "date": "2026-12-12",
+      "title": "Ушел в отставку премьер Бельгии, мешавший изъять активы России",
+      "source": "РБК",
+      "original_title": "Ушел в отставку премьер Бельгии, мешавший изъять активы России",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZNGJHd24wUmMwMmZmRWlPbEgya2F6SUtqS01KSHVETVhwOHp0b1hkVUJvUlpaa2pGcm9IRGFqLWNEaUd0ekVKUWZLOHJRN29WTjNPWnpNZnlvSmVqZnA3MU9wZGx4MUVuRWhfLUZIdkvSAXtBVV95cUxPNDdZRXdkVFZoX0VPVVVCWk44aEgtT3FTQjc1d3pWV05IZUIxMk10enc1N3ljQk03UmZ0VVAxSGFILW1idGZKUXBLUEIzdlk2VU9BTl8zbnEzR2lBT00tTmFVN3ZHVTNlOG1oUFpuR28xRUlCemFyVTc5YWs?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-12"
