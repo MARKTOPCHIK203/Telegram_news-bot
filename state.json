@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "5d7d64f6df0cf9f83d2395ba",
-      "ts": 1794496268.3712597,
-      "date": "2026-11-12",
-      "title": "Путин: хотелось бы, чтобы мир на Украине был вечным",
-      "source": "Кубань 24",
-      "topic": "События"
-    },
-    {
       "id": "5bb9cd1b4237ecb5022506e8",
       "ts": 1794496804.7884846,
       "date": "2026-11-12",
@@ -14141,6 +14133,16 @@
       "original_title": "Politico раскрыла планы европейских лидеров в отношении России на G20",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yV0tfSUttdUk5dVVkUEhjUVFZdmVfbHBFeHY1OXM1cjRCZ3hkcTFGNkNzRVZCblN6UjZWUDI3akJwLW11bDNhUjZJVURzTzV4RDl3Vnp0MGx0aVdtU3RzZTV1dndpMTlQWm9teWpjZzTSAXtBVV95cUxPQkNWWDI1dV81OUpYT3FGQTdWZUtBODRad3BsWTdEc214ZXBpemlwbDhRR09hWlJyNU03Q0lKMmx6NGhNVE5kVzV1TFA4c3hIWEJ1N2JnR2NaTUxZUDlNdnpvSlJsQXlvUVBtR3pCYU56OFRsRjFVNVhaX1E?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "5c255340757bbcc5e84851a8",
+      "ts": 1797088548.8383112,
+      "date": "2026-12-12",
+      "title": "Минобороны сообщило об ударе по электроподстанции «Киевская»",
+      "source": "РБК",
+      "original_title": "Минобороны сообщило об ударе по электроподстанции «Киевская»",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FcmhnLXB4b0VTZHJmakYyUjh5SjNkYmNVZ3laVUprdHVVcjNFUXlOV1FFQTJ4VnBLNDlaLXdyNHdpUldIY1pXRmhJYkVLSjBHRFhvVVZNVXBEdDE1UFRkLTJMUXBkZ9IBcEFVX3lxTE91aHhnR2pnVHUwQ1ZjMXlQeGpnbmNHb1QzX1Y0WVVPNXp5dmRhWXBIWHRuODFzcDViZE5EMUVQczVad0JaRU82T0YwM0x0NnhmcFNFLVBTUU15RXJCT056d0JaYTlUU3UzWFpTVHoteXI?oc=5",
+      "topic": "Энергетика"
     }
   ],
   "daily_digest_date": "2026-12-12"
