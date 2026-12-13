@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "14c73e2338174a855a496eb8",
-      "ts": 1794557319.6579719,
-      "date": "2026-11-13",
-      "title": "Захваченные Россией иностранные компании перечисляют миллиарды рублей на войну против Украины — Bloomberg",
-      "source": "The Insider",
-      "topic": "События"
-    },
-    {
       "id": "e2d1536b0ed7fb8fb1ed0249",
       "ts": 1794557585.3394146,
       "date": "2026-11-13",
@@ -13616,6 +13608,16 @@
       "source": "РБК",
       "original_title": "Минобороны сообщило об уничтожении 14 украинских беспилотников за ночь",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUYU9vakRnb1prMTdLLU1PZkhjczAxUzk1b1JxYmx6b0MtTUpzZ25lb1pqYUNHRjFlcndjdl93QTNZdUw0cUlVVzJCMUFZX0hqQmhuOGxqbWZMTERNNmduQ2lHbnNnUdIBcEFVX3lxTFBYTWtab3Z6TjY4S28xQXplUndvczREbG9kUDEyb3VUbmI4bTJYelpYdjFaSnM5dHNLWFoxYmlwdzlQMHBXS1FIZmMzTVU1YWFIalVjeGJLekRrZmJCQnNQT3VYSDJvUkw0VVNXUkZZNFQ?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "f65e80fe9d836604ebb50db5",
+      "ts": 1797149344.4637103,
+      "date": "2026-12-13",
+      "title": "«Невероятно унизительно». Датский комик, которого четыре месяца тайно снимали для телешоу, рассказал о своих переживаниях",
+      "source": "BBC News Русская служба",
+      "original_title": "«Невероятно унизительно». Датский комик, которого четыре месяца тайно снимали для телешоу, рассказал о своих переживаниях",
+      "link": "https://www.bbc.com/russian/articles/cw1mdyznleejo?at_medium=RSS&at_campaign=rss",
       "topic": "События"
     }
   ],
