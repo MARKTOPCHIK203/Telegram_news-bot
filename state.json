@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "b47ef61801d614756f8eefd8",
-      "ts": 1794567669.980096,
-      "date": "2026-11-13",
-      "title": "Песков оценил кандидатуры Макрона и Каллас как переговорщиков от ЕС",
-      "source": "РБК",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "25395a2029d55a5919a4f863",
       "ts": 1794567940.646663,
       "date": "2026-11-13",
@@ -13417,6 +13409,16 @@
       "original_title": "Путин заявил о готовности России отразить возможное нападение Европы",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxai14WFdBMmNiU3ZGYmVqODNmcXY5OHg0d0FNZXlwRktqczlvVkZ4bnl5Uk5mc2Q4Z1E2Q2dkakprYkxZLTBaMW95ZVlhY2lKWnBHLVppQlhENTVqRzZnUDBycnBHNjRmczItbzdoVUvSAXtBVV95cUxQSktJRDFYRzd0bWtHdXYtaUdNZzhRa2I1aUwtV2J3WktBeFFmS1FPSlYtLUFKYk0wbzdFeTBtUU0tajE0UHNlcjdYNkdEVmNxMnltaHVDM1JSeVVPVXh3V2J6by1qRE01X0JHMFYzV1FpcWRGUjRxdmlVczQ?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "388198bc17be01057d2cdf02",
+      "ts": 1797159866.7403288,
+      "date": "2026-12-13",
+      "title": "Минэнерго Украины сообщило об отключениях света в ряде областей",
+      "source": "РБК",
+      "original_title": "Минэнерго Украины сообщило об отключениях света в ряде областей",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sX2E2TzRKbkVxdm9zQmJBSmE5a3VhUng1SGEzd1FwQnNRaXpzV2F2TFlpVjE1bXZRMFdkbnN3Rl9rMmZQZ3h1NHM0NkF1TkNqT2R1M1NhQUZWX0lpWEU3MkZHTzBPQdIBcEFVX3lxTE4td0EzUHhtTXZuRmZHM2JHaGZKNEk4Sks3VnFWNVl5WEx1MTlXUzI3MUc1ei1kYnZWUGJiU2hXR1N0clE3NlF6cldycHNCaXpia0RaRnRrNFVSMWQtNGxNbHNfV0RXWUdjOTdLc2x4YUI?oc=5",
+      "topic": "Энергетика"
     }
   ],
   "daily_digest_date": "2026-12-13"
