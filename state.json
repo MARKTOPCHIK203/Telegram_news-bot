@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "ff557cde8958597be140025a",
-      "ts": 1794649651.5513225,
-      "date": "2026-11-14",
-      "title": "Минобороны сообщило об ударах по используемой ВСУ инфраструктуре Украины",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "6b0b4ec4ac5f96532c4ae41e",
       "ts": 1794650177.2987323,
       "date": "2026-11-14",
@@ -13077,6 +13069,16 @@
       "original_title": "Reuters узнало о согласовании ЕС 22-го пакета антироссийских санкций",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmpUaW9wU1ZXbGJycTFIQ2Z2bHNfYzJGMXdSYktraFVCYWdOamtzTUF5NEJvZ2ZRNGZHd0JWSDRURlRoQWdRMVQtUlVPZV9GMU5FcEd3blRraGJFZGQ0RFJoaEdEZjNPT2R5TWJOSmttM2FBeTdUakpCcnV4VzdPeHRKMNIBe0FVX3lxTFBYSVRWRzQ2ZkppZ0c3ZGZhb01GendkYnAzNG85OEJFMmMxQmIyRGYweDlSSWdXUEdRVjZsLXRzWVIxRlFhUTFxS2NENkJXc05wTTVGamRkaGxId3VsaGFJLVJVVjhzVVYyTzY5c2Z1ZTNkakhCSDZXSG1NMA?oc=5",
       "topic": "Международные события"
+    },
+    {
+      "id": "5079504c59c2a5fee80439dd",
+      "ts": 1797241784.8235295,
+      "date": "2026-12-14",
+      "title": "Кремль прокомментировал идею о создании фонда восстановления Украины",
+      "source": "РБК",
+      "original_title": "Кремль прокомментировал идею о создании фонда восстановления Украины",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjk0QWdOb0RrcjRuVFJtRjBpRldqUkVGVVl5X1hYMEtZb0U3ZURHZXA2ZVg0Q2o0VXAxTXluS25yN1RkdmdhNldfOXd4OWNaNjZDTWpTMlNwTlFRNWM4bTNZRVJ2MGJxZVU5dlNzZ0xoQVVsYjlrTENaazBjQVFzcFl1WdIBe0FVX3lxTFBMZ0hBRklJdHQwclNtN0pLQ3lRMXJzdmdiSVZNUW5iN3loTFEtTE1wX1QwTTgzX2p6NFZ5VEQxYk5yNGFQQzNtcGRBQk1oaF8wemFjNnpnTjR6ZkF6STRrUW93LXlQOGlITm9tNlp6ODBBZXc4N3hkU0lxRQ?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-14"
