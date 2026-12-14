@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "24c4af6c2084f7645c013418",
-      "ts": 1794654097.6322775,
-      "date": "2026-11-14",
-      "title": "На Украине отказались закреплять нейтралитет страны в Конституции",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "b73784fe68a63b133fbeae1c",
       "ts": 1794655144.1132083,
       "date": "2026-11-14",
@@ -13048,6 +13040,16 @@
       "source": "РБК",
       "original_title": "Путин сменил посла России в Швейцарии",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xWjJLNEFid201UE84S0R1UVVhMFR0QWZVMFFlVUx3eVJScEZBMkdaUm5oVjdkTXdRU2I0Szc4VGFjYjJFeXFoU3Q0ZlZNNmxIVzNOck5YUnJqampGOXlqbk9MTlhvUFhsNjhiZDY3WEXSAXtBVV95cUxQU3U3RjdDXzBuWktzRm42bUhuWjR3bFYxNlRwNEVvQ2I5Q2VYZVlUTW02bFFUV1Njal96LUhlYnBDSTIwTzVRRFViTUxPdTFJMWtiMWlpVVBkVThGZHdVMlYxc090ZWN6SmZ6TS1kdzJVcmZQVHkyRk1YYlE?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "236fa1a3200f800ced6f06a6",
+      "ts": 1797246136.4406874,
+      "date": "2026-12-14",
+      "title": "Посол сообщил об изучении Нидерландами роли Destinus в атаках на Россию",
+      "source": "РБК",
+      "original_title": "Посол сообщил об изучении Нидерландами роли Destinus в атаках на Россию",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45R0otQjBEZmlIMFJ4Tk1IX1VwcS14Y0dNc29HZnpUNUtNU1VrQ0NRZ3UybVNmQXo0eEo5TklLVjBWc0N4Rjh0RTJhLVJPVTJLUEhaU0NGWlU4Z1BpSHVoNm4waGxwd9IBcEFVX3lxTE5mYjhhNkt2cmpNNDF1cUl6YjNkZEVqNTdZempxUmtqNHNXQkxIYnAxbU5PZzduMnFBUDRvSl8zcFBiWWFBbXZDMXJITzdWUEdINFZTUm9EZXlEbnFwdVFZcHh5U2lQOUhaT3ZqTFdId18?oc=5",
       "topic": "События"
     }
   ],
