@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "58692332bb1784cc325207af",
-      "ts": 1794614902.9725947,
-      "date": "2026-11-14",
-      "title": "В Ингушетии объявили ракетную опасность",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
       "id": "cdf84d69dd43dc464b973368",
       "ts": 1794615170.388351,
       "date": "2026-11-14",
@@ -13362,6 +13354,16 @@
       "source": "РБК",
       "original_title": "Силы ПВО за день сбили 17 украинских беспилотников над регионами России",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DWkt2cjBFUVBmT1gyWF9HakJuQl9WYnlXdFVoZTBPNUZEUDgtUTdvc2tvNkV3Mi15bjk5XzdQWFp4RmpwcTAxNVlQd0xZUWVNQlhqMGcxRnpNcjc5WGJqTkJLclctaUw1Vy1UX0RrUk1CUGotc3fSAXBBVV95cUxNbDd5TngwbHVVdGZqRHlobWgyNHZwUmpJQ0dPVHNNc0QxY2twWlpUbzAyVW5vaTBPWlNnSlNXWlZjTWdaZkFBbUM3aWplREJ0LXRSODhvN28wRW04TkFiNG9vdFhpWE5SQUZMOGk2X0tl?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "e80e7600959881d3888e0ca0",
+      "ts": 1797206938.7200518,
+      "date": "2026-12-14",
+      "title": "БПЛА атаковали три турецких судна с мандаринами в Черном море",
+      "source": "РБК",
+      "original_title": "БПЛА атаковали три турецких судна с мандаринами в Черном море",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JNHY1MzlUalY3MFNTb1prQzRxcGZzU0k5VzlxLS12VVRNU1hNN01TUHd6eW5BR0ROT3RqeWp4NmZtU0hVRThBVXFkSHNaZWxob3BGZ09rMGNscVpkTFFaTHltdHVMd9IBcEFVX3lxTE9HUk15elpSLTU0RjJkWHczWHVSbFlPNlRSZkl0bEQ5TVlMYV9aTHYzU1NfWGN5aVNBaTJnWThSZXJCXy1vU0VjZkJ6ekw3SEFjazZCRE9HYlBIVXV4RGJqZktBeEJoRjR6emx4cUFlQk4?oc=5",
       "topic": "События"
     }
   ],
