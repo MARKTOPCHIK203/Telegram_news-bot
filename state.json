@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "bd29d4d453e3f747fe361c97",
-      "ts": 1794647818.1662977,
-      "date": "2026-11-14",
-      "title": "Минобороны сообщило об ударах по объектам энергетической и транспортной инфраструктуры Украины",
-      "source": "Интерфакс",
-      "topic": "Энергетика"
-    },
-    {
-      "id": "cfa60746ada661146a96e1a5",
-      "ts": 1794647819.095021,
-      "date": "2026-11-14",
-      "title": "Шохин спрогнозировал сокращения в российских компаниях в 2027 году",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "57b22d7eeaac30e4488ca9ac",
       "ts": 1794649127.508152,
       "date": "2026-11-14",
@@ -13099,6 +13083,16 @@
       "original_title": "Дмитриев заявил о планах создать с США фонд восстановления Украины",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzcGRqLWdmT0hBN0lPTzZTbmpoTG5JLTYtSXFBMmx0R1B5emcyakcyS21lWm1ySmU5UHRQNlAxS2ZpeXBySU93ZVF2QXVvWHZtTkpQUml2Sjg1LXdzTnlfTDhMZlZUWHF4eGtlSnBXSlXSAXtBVV95cUxQTko1bWlsRlRKZ0dBaTN4dGh6Zm9uMGFkR1RlUjNkQzluT192Qkc1RVVab3EzNmR6S2dDMXpEWnoxWlY4b01aZHlkN0RPV2JraVhOdkk4MDI0a0d2Zzkwd0Q4aGJYcUJKUGdJQUV2M3Z0d0hoMzJlWC0xWDQ?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "04bb003fa3090ff105875076",
+      "ts": 1797239885.5019097,
+      "date": "2026-12-14",
+      "title": "Reuters узнало о согласовании ЕС 22-го пакета антироссийских санкций",
+      "source": "РБК",
+      "original_title": "Reuters узнало о согласовании ЕС 22-го пакета антироссийских санкций",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmpUaW9wU1ZXbGJycTFIQ2Z2bHNfYzJGMXdSYktraFVCYWdOamtzTUF5NEJvZ2ZRNGZHd0JWSDRURlRoQWdRMVQtUlVPZV9GMU5FcEd3blRraGJFZGQ0RFJoaEdEZjNPT2R5TWJOSmttM2FBeTdUakpCcnV4VzdPeHRKMNIBe0FVX3lxTFBYSVRWRzQ2ZkppZ0c3ZGZhb01GendkYnAzNG85OEJFMmMxQmIyRGYweDlSSWdXUEdRVjZsLXRzWVIxRlFhUTFxS2NENkJXc05wTTVGamRkaGxId3VsaGFJLVJVVjhzVVYyTzY5c2Z1ZTNkakhCSDZXSG1NMA?oc=5",
+      "topic": "Международные события"
     }
   ],
   "daily_digest_date": "2026-12-14"
