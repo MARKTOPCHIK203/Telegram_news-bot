@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "a1359a85d96a7d9f92029e88",
-      "ts": 1794659390.0444567,
-      "date": "2026-11-14",
-      "title": "Белый дом анонсировал первый в истории трехсторонний саммит США, Китая и Россия. В повестке будет ядерное оружие, а не Украина",
-      "source": "BBC News Русская служба",
-      "topic": "События"
-    },
-    {
-      "id": "adfe535ccbb64d200573bd31",
-      "ts": 1794659390.998136,
-      "date": "2026-11-14",
-      "title": "Зеленский: Украина не будет закреплять в конституции нейтральный статус",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "cfb164a2d084e05934adcb12",
       "ts": 1794659653.0543349,
       "date": "2026-11-14",
@@ -13014,6 +12998,16 @@
       "source": "РБК",
       "original_title": "Карпин поставил «четверку» сборной России по итогам 2026 года",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hRzVJMl9VVjZNTkQ0czhxQUEzYUVGYXYwTTJuenYxYnB4V1B2Z3F6b0NucldQWDBRazhmQzBFbVp3RVBBRlBtVlJqVEJPRWhfbFhTZ3pScXNkdFRwSDVDS2JZUVZFQmRQOE9IeNIBd0FVX3lxTE85RXFjMEJVbXZfRWFhLUNiZl9sOWlDeGxVZWpDTkRrY1J6MTg1V3JfMXV3SEtmMTlKUWhUUzJNMEo5WERnNVpqeFVOcmdEOVUwdmp6cGtvZGs5WllXNjVnazZha3BOeUpJbmJDQVUyUV90VGNSSEh3?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "b8a4739d9089ec4c528b1a96",
+      "ts": 1797251590.5999658,
+      "date": "2026-12-14",
+      "title": "Британская разведка оценила риск военного столкновения России с НАТО",
+      "source": "РБК",
+      "original_title": "Британская разведка оценила риск военного столкновения России с НАТО",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LWW9MMzNaenNBVGZTaE1KTEQxeVJWR0tMMGp0VGhWUW53bTV1MVhYajFKUmMweWYyM3BwOEtoMG5jLVZnQ0hyUUdmckJ1Z2t0OFA0NzRiWVZ5OVBSRUlWWnA1LTI0QdIBcEFVX3lxTE1wdnljWmEyQlg4TVN1VFR6NklsUVFrTGU4eGk4Z0V3MGZJRnB5R280QnBKckhoWWRidTd2LW9GLU5VLW1CcUY4SEE0Ql9fUG14cnR4ckZpVE0wYmJIV3JwSzhncm5LekZXSHNScGlKQnU?oc=5",
       "topic": "События"
     }
   ],
