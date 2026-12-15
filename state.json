@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "c9d6e7dbdd60b8e910fcef24",
-      "ts": 1794722117.5985045,
-      "date": "2026-11-15",
-      "title": "Минобороны РФ: за ночь перехвачены и уничтожены 533 украинских беспилотника",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
-      "id": "620bdef4f786e1176dbb25d5",
-      "ts": 1794722118.457883,
-      "date": "2026-11-15",
-      "title": "Российские военные нанесли удары по порту Черноморск и сухогрузу",
-      "source": "Интерфакс",
-      "topic": "События"
-    },
-    {
-      "id": "7753e01f57172e40541ef803",
-      "ts": 1794722381.2300487,
-      "date": "2026-11-15",
-      "title": "Минобороны РФ заявило о поражении за ночь 553 украинских беспилотников",
-      "source": "Интерфакс",
-      "topic": "События"
-    },
-    {
-      "id": "5b338e72c99c370828698f4c",
-      "ts": 1794722382.245613,
-      "date": "2026-11-15",
-      "title": "Минобороны РФ сообщило об ударе по объекту энергетики в Ровенской области",
-      "source": "Интерфакс",
-      "topic": "Энергетика"
-    },
-    {
       "id": "199fe1cfe39d493d28194197",
       "ts": 1794722645.5417356,
       "date": "2026-11-15",
@@ -12750,6 +12718,16 @@
       "source": "РБК",
       "original_title": "Бернэм заявил, что Британия не желает эскалации отношений с Россией",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oT19CYVFkVHFlVl9xNzlkMV9tbThlQmNWRHpjNXZRUVNLUGpVTU5BbkpFMWZtQzR2bHV5ZVNNcHdhM3ZwX0paaTlKc2FoWHlPQVk2bTFweUNjUFpHbTZTQzB4dnJjNFdNb3VkU01CUWFtLUJCWFdXUg?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "0e096076ad2ebb70e347deb6",
+      "ts": 1797314523.1571352,
+      "date": "2026-12-15",
+      "title": "Над Крымом и Брянской областью сбили 27 украинских беспилотников",
+      "source": "РБК",
+      "original_title": "Над Крымом и Брянской областью сбили 27 украинских беспилотников",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxVk5ZRFJWQ2NESGFLS0w5VTY3bmJVd2hkNVZwc09INmRNbjBpOTNrSjU4Uk4tZlE3dVdwZGdFZU9RUzZEV0c4Wm4xTzJPaF9SemhIMWdpOE1ZZW5UNThvV1VIdkZNVEhobVNaSlRvVGM0TFVJdWJDc9IBcEFVX3lxTE82ekl5MzNoYUo2Um5YT0tJTnpCS0hyMktZX3gwT1RNVTZUcjhwT2tLTDdGcGszUWdNQ1NhVHEzYks0c1gycWVjYURXWUlUV1RHcVdEbF9DTTdtLVpBX09tTV9YaF82WkNvd05ZV1VhQ3o?oc=5",
       "topic": "События"
     }
   ],
