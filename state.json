@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "99abd7a7b6ab24c20537a3b2",
-      "ts": 1794760244.317129,
-      "date": "2026-11-15",
-      "title": "Эстония закроет границу с Россией с 1 декабря",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "49c9edf04e460b497518987f",
       "ts": 1794760507.8112845,
       "date": "2026-11-15",
@@ -12424,6 +12416,16 @@
       "source": "РБК",
       "original_title": "Обмен пленными между Россией и Украиной продлится два дня",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RLUp1ZFpXcTVBQTV1dnlPTklyTGVSNnhCQkcxU3NjU0tURHhCVDZRRUROaTZaTklNMjd6Z2VDLXh6NU83djhyYTFnZDFRYzBaVEJnazZPRnVHT3pubGFlR0xXNUpZZnB4NzdfNE5QcEjSAXtBVV95cUxNd1BwVkZwY2xNZnlVZER1UnE1SHdDRWpsb0puT1lKejB2Mk1NMUo0R0Fyc2M5RmtLckx4am1qZTUxUXRVamd6b0NsMGVsSHktTlYzMEc1bmwwYkI1TVhhNWEyVHU3ZWVSNGdfbUx6MjhscXQtWGJwTUpSQms?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "0a8fa6bcf953baaa173f963b",
+      "ts": 1797352489.0616772,
+      "date": "2026-12-15",
+      "title": "Россия и Украина начали масштабный обмен военнопленными",
+      "source": "РБК",
+      "original_title": "Россия и Украина начали масштабный обмен военнопленными",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SnI5aHduT1lDLUZQLXo4dmxvX2diMVRzdi1ja1dZX1pEQi1RTDdRS2Z3YUJrMDJ2YTBRUUtOTnRidFRMRHFUNkliOHpOaFFmX29pdUdOZWFjS1BaaG1CQ29uOEZxeElFazRHQkNBa0XSAXtBVV95cUxPdFo5UUhzb3dtR1JZNndtbXdqUHljNzNMSFNtZ3BVZE9oTWo5dHRJREF0N3psemRzcmZlcDFaWUQ1V0tWZlp3NHVuMEl3RXBoM1dWdjc3VXdUamNHeEVaMUpKOVpSRC1JRVhZaDZNd0xJUU14MzByMmdXdE0?oc=5",
       "topic": "События"
     }
   ],
