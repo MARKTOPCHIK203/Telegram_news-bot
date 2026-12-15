@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "05320d8d63859e1bf56991bb",
-      "ts": 1794738936.8400245,
-      "date": "2026-11-15",
-      "title": "Кушнер раскрыл, в чем сходятся Россия и Украина на переговорах",
-      "source": "РБК",
-      "topic": "Дипломатия"
-    },
-    {
-      "id": "0679cc7b2997017f9b9f1352",
-      "ts": 1794738937.7290215,
-      "date": "2026-11-15",
-      "title": "Лавров ответил на условие Европы об Украине",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "05946684c509ef291f5ee940",
       "ts": 1794739200.1201713,
       "date": "2026-11-15",
@@ -12564,6 +12548,16 @@
       "source": "РБК",
       "original_title": "Глава МИД Италии заявил, что «не все российские туристы — шпионы»",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzQ5bjhxNUJSY2IybVluZnQ4czM4empYRURyNkUzd1dnMW5GZE94Q3U0MnlkVmJ2ZE1tYmtqVHFZSkM0akp4VGF2NmFyVFU4SzhIVDVCeEt6T0lxZ3BCVjUwX002VDd6RnE3YWNLc1d3MXMtNTZKbmJPR0JnZUdId2Q4MA?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "9c2f8d158a34f778630082a0",
+      "ts": 1797331012.329836,
+      "date": "2026-12-15",
+      "title": "«Для танго нужны двое». Трамп не согласился с тем, что только Путин может остановить войну в Украине",
+      "source": "BBC News Русская служба",
+      "original_title": "«Для танго нужны двое». Трамп не согласился с тем, что только Путин может остановить войну в Украине",
+      "link": "https://www.bbc.com/russian/articles/ckjwjelgj2ejo?at_medium=RSS&at_campaign=rss",
       "topic": "События"
     }
   ],
