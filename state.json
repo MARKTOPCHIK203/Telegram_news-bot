@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "5dcb0b8ad6782ba0a3891a91",
-      "ts": 1794739463.7179582,
-      "date": "2026-11-15",
-      "title": "Лавров рассказал, как выстроят переговорную линию РФ по Украине",
-      "source": "ТАСС",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "30f310d50ccd9120ea92616f",
       "ts": 1794739726.9777575,
       "date": "2026-11-15",
@@ -12550,6 +12542,26 @@
       "source": "BBC News Русская служба",
       "original_title": "«Для танго нужны двое». Трамп не согласился с тем, что только Путин может остановить войну в Украине",
       "link": "https://www.bbc.com/russian/articles/ckjwjelgj2ejo?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
+    },
+    {
+      "id": "1d7d57bba98821e6e2dd383b",
+      "ts": 1797331569.915052,
+      "date": "2026-12-15",
+      "title": "В ЕС подвели итоги 2026 года фразой «Россию по-прежнему не сдержать»",
+      "source": "РБК",
+      "original_title": "В ЕС подвели итоги 2026 года фразой «Россию по-прежнему не сдержать»",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVGd2VnhTal9IbThMV2dSbDNRdnZZaUpmT3l0bkt2TEdHWDlMM0toVmNSTGd6VlJZRERqVFZsNHhYU2dXMXNBTVlfZlFSSHJiWDVEZWE3OGduV2VUZF9lb29jeU01RHFHWWx1OHhOMUNXSnlLNnlMVzhzRG42WkRqR0tzc9IBe0FVX3lxTE12MkdOeFFWa1VXRFV2SWV1eHVNei1YWF9zb2JjbHJIc0hQdEktMVQwVnpRMXVYYklGMnFzNjRPY3kzc0htYjdtMFJ0aVlBQ1l4Q0RHMmFyR0FWVlZNNUtmbEEwQm1oQ3F5Mk9KOFppLVlIUE9jVlFQUlJ6RQ?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "3f27e1e11bf3d4e5a048462b",
+      "ts": 1797331570.745769,
+      "date": "2026-12-15",
+      "title": "В Гомеле приземлился самолет с украинскими военнопленными для обмена",
+      "source": "РБК",
+      "original_title": "В Гомеле приземлился самолет с украинскими военнопленными для обмена",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yTFNYengtQ1cyRm1Cbl9jWmRvbHdVWXgtUmd3anNaRDViOEJhd2RWaVpZanFhZnpONmZmaEFsR1RSOF9nelRMRWRFbV9od0pFWTIxZUlFYk9wNkozUWJMYnlnMHFzUdIBcEFVX3lxTFA5bmw5Y0NpQjJxbVpuOFItVkRhNjk2M3VUX3M0bnQ4S1NRUzhqTnFCMy1iekFiVXdwWGRXYXpKVDk5UXJka0JpNE50ZDFhN0w5dXIyODV2ajZzNEF2NHJSYUVNVjJkODVhYU8yQjM4Q0E?oc=5",
       "topic": "События"
     }
   ],
