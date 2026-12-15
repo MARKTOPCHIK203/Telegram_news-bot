@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "49c9edf04e460b497518987f",
-      "ts": 1794760507.8112845,
-      "date": "2026-11-15",
-      "title": "Омск вновь примет чемпионат России по фигурному катанию",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "334b144eeed4ec46a0423bad",
       "ts": 1794761549.1669934,
       "date": "2026-11-15",
@@ -12426,6 +12418,16 @@
       "source": "РБК",
       "original_title": "Россия и Украина начали масштабный обмен военнопленными",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SnI5aHduT1lDLUZQLXo4dmxvX2diMVRzdi1ja1dZX1pEQi1RTDdRS2Z3YUJrMDJ2YTBRUUtOTnRidFRMRHFUNkliOHpOaFFmX29pdUdOZWFjS1BaaG1CQ29uOEZxeElFazRHQkNBa0XSAXtBVV95cUxPdFo5UUhzb3dtR1JZNndtbXdqUHljNzNMSFNtZ3BVZE9oTWo5dHRJREF0N3psemRzcmZlcDFaWUQ1V0tWZlp3NHVuMEl3RXBoM1dWdjc3VXdUamNHeEVaMUpKOVpSRC1JRVhZaDZNd0xJUU14MzByMmdXdE0?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "619942d4a1006b2d2add61bf",
+      "ts": 1797352762.9616401,
+      "date": "2026-12-15",
+      "title": "Автобусы с российскими и украинскими военными приехали на место обмена",
+      "source": "РБК",
+      "original_title": "Автобусы с российскими и украинскими военными приехали на место обмена",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd29CTW5pVVNpN09oVjJaNjFVZ3JrZkVOQ1lNN1lGZzBBcmdNNGVsWmNjY1JOR0JYdF9iYXFRQldETkNpTDBDeHVVazZCMGxkSkNUeWVzNFVIWmVlUHFwa2xUQVYwN0FHM2ZhVTZxeFBIWEZuUkVMWnlabFhlWUdyZllpTQ?oc=5",
       "topic": "События"
     }
   ],
