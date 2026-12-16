@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "c27e14515403016d978aa407",
-      "ts": 1794827489.5365558,
-      "date": "2026-11-16",
-      "title": "Песков заявил, что Россия не раскрывает детали обсуждения с США",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "699e73f9159c3c102626fede",
       "ts": 1794828027.3945644,
       "date": "2026-11-16",
@@ -12050,6 +12042,16 @@
       "source": "РБК",
       "original_title": "Посол России в Белоруссии Грызлов встретился с делегацией США",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bHFMZ1hhdFRYQnp0d1o1VnoxTWRXa21IT0pPNVlJMGFxTnNoUHBaV1Jrd0JWTjhENFN5TWpLREJrMjBmNmVpUjU5Mi05bEY3aFZzSW5oUE9qZFE0SnRpbE1xX0VabFFscHpYSXlsY3HSAXtBVV95cUxOaHpRNDVLQ0NSTGpsUUpvS0VTMGk2VDQ1bE9QYnpXcHlxZGhKYjF1RkdrUFlVakVVa0NJbkZFQVM0WGlHT1RyZF9pTmc1LWJmTTdYNXFZYkJINXZCRzZKR0pnbUpwVDFLMXhsSXhtOUhUVG52ZjFNWGlwenc?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "20556e7e462eff1b546794b3",
+      "ts": 1797419756.8339956,
+      "date": "2026-12-16",
+      "title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
+      "source": "BBC News Русская служба",
+      "original_title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
+      "link": "https://www.bbc.com/russian/articles/cm879zq71n39o?at_medium=RSS&at_campaign=rss",
       "topic": "События"
     }
   ],
