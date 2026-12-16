@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "699e73f9159c3c102626fede",
-      "ts": 1794828027.3945644,
-      "date": "2026-11-16",
-      "title": "Совет Евросоюза одобрил Украине транш почти на €8 млрд",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "8401a95a614d5a9002d176b1",
       "ts": 1794829072.3814273,
       "date": "2026-11-16",
@@ -12052,6 +12044,16 @@
       "source": "BBC News Русская служба",
       "original_title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
       "link": "https://www.bbc.com/russian/articles/cm879zq71n39o?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
+    },
+    {
+      "id": "ce802463de19dddbebc9b696",
+      "ts": 1797420305.400641,
+      "date": "2026-12-16",
+      "title": "На границе Украины и Белоруссии началась встреча по обмену пленными",
+      "source": "РБК",
+      "original_title": "На границе Украины и Белоруссии началась встреча по обмену пленными",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16QWlqb2JyQ3JiTWlLTjlPeThxTXQ5QzF3X1ZkLWV3a19vM2N5aWRZTzN6R0taa0hKeTJxTmE1ZklhTGJyQVV4bzNxTUtMV2I0T2pjSmJ2Z04ydGduNWJWb1VOWUcwYVhMUWxzMlNmU2TSAXtBVV95cUxQdDFqQVVRUkItWnhPN0pJTVQwTF9ELXdkMnR5RldFQ1h4U1VUc0lPTDFYNDlXenl2SGlkWnp4NnUxY3k0VUZkVl9HOEU4MXNneXdwYTJJS2ZtZlU1U0pMbjF4NU4xN25pY0R1dEZmVWNqb0ZpYmdlUU9fWkk?oc=5",
       "topic": "События"
     }
   ],
