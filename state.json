@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "5b1364918af9e202c92152c2",
-      "ts": 1794788870.6706905,
-      "date": "2026-11-16",
-      "title": "Жителя Камчатки осудили на 14 лет за передачу данных украинским спецслужбам",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
-      "id": "415b9749faf871fcacc22146",
-      "ts": 1794788871.60534,
-      "date": "2026-11-16",
-      "title": "Персидский фронтир",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "e8d06610f09ec5d898503c2e",
       "ts": 1794789134.8720503,
       "date": "2026-11-16",
@@ -12377,6 +12361,16 @@
       "original_title": "Politico раскрыло детали анонсированных США переговоров с Украиной и ЕС",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQmdTNFdtVDhfbTgzZG5ubXlGSTJUYTZRQWQ0WWNUQWdjdFB4a1FSZ2tSUF9jU3NseUNhWWJIWUdENFhKbFg2UllSYWJrNG9fV0dKN3hCQlUzVkJheEJHd3FoaWxOQWZhUmlDanRFT0_SAXtBVV95cUxPQW1VTWU2M1Z0QWw1YmxlLVliam9lN1JieEh2VWRQQkp0dTZzY3ZtV0JNd1hFWk1RNDVyVGFEZVgwUHNfNlRJNGdZRlgyR1Bzb0FxblMtZnFINkdhVVpZYjlYZkpjYzhmTUVodlFMOHNEcDRjYW40SUhKbnM?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "d64e8de1d07eab6a93f29682",
+      "ts": 1797381018.2857451,
+      "date": "2026-12-16",
+      "title": "Макрон ответил на вопрос о переходе Трампа на сторону России",
+      "source": "РБК",
+      "original_title": "Макрон ответил на вопрос о переходе Трампа на сторону России",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BVW1Ec05WM2lxdXZWX3pwSHNyZ3dKYU1XMnNtUW9ldVNYQzdxLXFWck5zNEpLOU1SY1FRT3g1V0lxb096bERGeDNRdG9vbG94cVhDS3Vvamg3V3d0UHB3R0FhSS1raG1SMlVzdmlPSUvSAXtBVV95cUxQczZuY2loLUhocHcyME9TaGJBVWxxN0hVWGItV1ZQLXFONHBvUmYyRWpDU2hFMmt0QnVTck51a1UyY3BFS0V5SUw0V1VXbk92cE1jbHk4Zm1rOFR0ckMxYWxQYk4yMHQwY0dhUFR2SC1nZEdaeldBY2dhbTg?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-15"
