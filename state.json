@@ -1,30 +1,6 @@
 {
   "posts": [
     {
-      "id": "86e88bea29adab82dc0eef09",
-      "ts": 1794787282.4968917,
-      "date": "2026-11-16",
-      "title": "На Западе высказались об инциденте с \"Азовом\"* на Украине",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
-      "id": "893e9ad279807b03915a86b6",
-      "ts": 1794787283.3758762,
-      "date": "2026-11-16",
-      "title": "Премьер Украины заявил о «крайне тяжелой» ситуации в энергетике",
-      "source": "РБК",
-      "topic": "Энергетика"
-    },
-    {
-      "id": "547bfc716743feb78fb6150f",
-      "ts": 1794787284.271126,
-      "date": "2026-11-16",
-      "title": "Что будут делать европейцы на переговорах по Украине",
-      "source": "Ведомости",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "c6944eca563b619912750f63",
       "ts": 1794787546.8820734,
       "date": "2026-11-16",
@@ -12449,6 +12425,46 @@
       "original_title": "Начался самый большой обмен пленными между Россией и Украиной — на первом этапе по формуле «500 на 500»",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUTRrcU01N19UaTlDeUFhMHdlSjFrZkVoVEUwVXFiWU93VW1QeUo4a1g1dVNacENlRnVkdW5razJRYVRfRzEzdUNuWjFnR3Q0YjBxaEVtVG9zZWVmMFpR0gFkQVVfeXFMTmZQSHRQa2R2U0FUcGlHRXU4SVRMUGpONFlNVEZqb0FSb1NxSTJYajZlOEtGYXNjU3R6QVAyZ0k1ak9Sb1dSRXQxQjZRakZOeHZ2ZzBjWFZHWl92N1RucFZUS014Ng?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "4966f030e82dc2dffb276852",
+      "ts": 1797379338.902873,
+      "date": "2026-12-16",
+      "title": "Трамп поблагодарил Россию и Украину за согласие на праздничное перемирие",
+      "source": "РБК",
+      "original_title": "Трамп поблагодарил Россию и Украину за согласие на праздничное перемирие",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nUkZqa2xWc0dNcHp4SGZBbVBpT2JUUnV3bS1kVm1aYWFvYWh0a2JObHFKVjFOTm12ckR2SkZxU25na1VtbVVzeWdtWThpZWpnMS1pQ3NOTTZvRFNZdHpCTlZLWVZEd9IBcEFVX3lxTE1iU0VUNjhMUU9OSVBsWGNCUTE2ZnFqSlkyTTUyRHRacm5LVVFkY2VvenRqYWNQRjR6cnRmQ25WMUtZY2YxdTJfRjFnYkstaDZCSHFpNS13QlNiMFRrd3FmanRRaVJCQ2hBTGxBTUxhMFU?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "4be2376098c7d793b85a5dfc",
+      "ts": 1797379339.6583915,
+      "date": "2026-12-16",
+      "title": "Вернувшиеся из украинского плена военные приземлились в Подмосковье",
+      "source": "РБК",
+      "original_title": "Вернувшиеся из украинского плена военные приземлились в Подмосковье",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11WEp1aUtabGpCb2ctRUFwbDVHVWplU1d1UU50Tnp2SzFLcTJPV3BoOGt1ZFk2VWlBV1ZqMnVJSVQ1VEhDdjM4cG91TW5vSTY4SFhHNGU3b3doLUNTVkR2MlJwRWJHd9IBcEFVX3lxTE1kOVN4VkI1S1FubzJZMFJaV0VUdzM1aDREZTJwSWtMNWNJcEJyVE9RWGs5bWVhdjhjVzFqcVdSWElUUGdqS1Q0Wjd5UjFuenNqdDd2ZzgtN1BiSy1LSV95dS1CRWw3LVZEQlhPV3FxZG0?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "cb4390e6df43574225204ff6",
+      "ts": 1797379341.67233,
+      "date": "2026-12-16",
+      "title": "Мерц заявил о готовности Европы к переговорам по Украине в любое время",
+      "source": "РБК",
+      "original_title": "Мерц заявил о готовности Европы к переговорам по Украине в любое время",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWE2LXpPU0NZRktiM1BveXZMWlF1cXNxdE56amVVdFI2RnZhSmlJeDlXYm15RGREdzg5QWtIdXdJMEhpTEo2RzltWXVnYUVaTENGanNpaVF6eUlTODVTcGsydnVRZVIxREM2bDZHenUyT1JUNHZVdFFsZm9FYmloOdIBe0FVX3lxTE5wTlJDOU1SdGhpMjBVSWxpWDBhc25DNW9wR0FXQmNkcEx1dFJJSHNGWlBJMnVvUUQ5a0RiNTlJVklfdUcxeGxsV3hZN1dCMnRWd1FYX1lZUkVFdDM1YmNVeFBwU2VkYnk3Rmp5RFA4ZTA5V1ZRcnJ1RUZ2Zw?oc=5",
+      "topic": "Дипломатия"
+    },
+    {
+      "id": "53ed5022647f76b079fe15b6",
+      "ts": 1797379343.7466962,
+      "date": "2026-12-16",
+      "title": "Politico раскрыло детали анонсированных США переговоров с Украиной и ЕС",
+      "source": "РБК",
+      "original_title": "Politico раскрыло детали анонсированных США переговоров с Украиной и ЕС",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQmdTNFdtVDhfbTgzZG5ubXlGSTJUYTZRQWQ0WWNUQWdjdFB4a1FSZ2tSUF9jU3NseUNhWWJIWUdENFhKbFg2UllSYWJrNG9fV0dKN3hCQlUzVkJheEJHd3FoaWxOQWZhUmlDanRFT0_SAXtBVV95cUxPQW1VTWU2M1Z0QWw1YmxlLVliam9lN1JieEh2VWRQQkp0dTZzY3ZtV0JNd1hFWk1RNDVyVGFEZVgwUHNfNlRJNGdZRlgyR1Bzb0FxblMtZnFINkdhVVpZYjlYZkpjYzhmTUVodlFMOHNEcDRjYW40SUhKbnM?oc=5",
+      "topic": "Дипломатия"
     }
   ],
   "daily_digest_date": "2026-12-15"
