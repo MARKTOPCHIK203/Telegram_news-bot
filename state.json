@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "866c68047788d2bf020758af",
-      "ts": 1794817009.350726,
-      "date": "2026-11-16",
-      "title": "Ввод жилья в России может столкнуться с продолжительным спадом",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "26d16a022a9795e684ef0541",
       "ts": 1794817270.7225761,
       "date": "2026-11-16",
@@ -12125,6 +12117,16 @@
       "original_title": "Советник Трампа призвал Зеленского всерьез заняться переговорами",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sUDRGakNodjdTT0w2bVVqU1dUR1hBZ05JX3J1ak9CT283M3BjV3lpQkZXazJXS0NELXBDc0ZWN2dhNWtNT2dJX2h1UlU2eTM1aGpwUllWVUZ0OHdXaWQ5Y3dpd09HSkNQS3dIYjVBU3ZKSGdTMFdId9IBcEFVX3lxTE5wU0lfN0I2SktkYjBlVzZGaXdIckFERGRLcmYwX21JM1psTEVUSDRFLVhyV1BIMkRHSlFRRmVmaU8yV2dzdU9IRGtuVEF3ZDNETlhZbTM4djlNd2x2YU1YTk9STTNYekxzU0ZNNjRud3k?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "d629fc0c4f5af91dd539394c",
+      "ts": 1797409235.3703578,
+      "date": "2026-12-16",
+      "title": "Глава завода в Сербии перед взрывами отказался от поставок для Киева",
+      "source": "РБК",
+      "original_title": "Глава завода в Сербии перед взрывами отказался от поставок для Киева",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Wbmh5OU9hYTZvNW1HVl9DSW5rOFVraVAtZ1BEWWFCajVubFJXT1o0c0NOcHhRWnZWNjM2c2ZiM1FlbzlHbWdQWldNLUU0RVotWG94blh3TjQxQ0Jrb0k1MUlWc21IQjVQVTdEQ3JNdGPSAXtBVV95cUxNdGZ2RnFTS3B5X0dGbTNBMUF4SEdCM21mZjAxRUZEQk1Vcnd2bWs5NVd6V2ZodWtJdmg2bkExYWpXRk5rX25FeTBfOExQTm5VWWhyaG9YNi1rZnFXaW5OS1RUVHBDVUh2UVVUUUc2U2MydVNUUWVaOVFJeXc?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-15"
