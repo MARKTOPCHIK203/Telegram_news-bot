@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "da4d07b6b64c4e148a3bb55a",
-      "ts": 1794873725.261335,
-      "date": "2026-11-17",
-      "title": "Песков оценил возможность участия Каллас в переговорах по Украине",
-      "source": "Ведомости",
-      "topic": "Дипломатия"
-    },
-    {
-      "id": "591e1a17f465133a652dd465",
-      "ts": 1794873726.1294687,
-      "date": "2026-11-17",
-      "title": "Лавров заявил о наличии у России «позиционного документа» по безопасности",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "23efb34f816c73325336263d",
       "ts": 1794874281.930572,
       "date": "2026-11-17",
@@ -11929,6 +11913,26 @@
       "original_title": "Эксперты оценили возможность сдвига после обмена между Россией и Украиной",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5may03cU1BRXFDYXdyRjlhdVZfU1dqdDdoQm1wdzM2a21SNFNIdDRmQ0d2aFZlZEFNV1ZmOThTY21NY3BzaWhyZUp1MEYwRmhiMUtoempkZ3dPbzhqWHFKNDVhUmFYcEo5eXBoRUZHU0XSAXtBVV95cUxQNXV0MzZJWE85WUl0R1R5cE12azBrcy05ZFFTLXpKSmJNaXRQeW9GR3huVTNHZVd6T3lnaTNseVpKWk8wMkJEWnJfOFVWai1YOUtxMzZzRUktcE14NXFyNk92a3N4cUd3NVRQT0VoU2JoZVdYTkM2VWo0ekU?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "3370e2f6fe5fd9d30d2df36c",
+      "ts": 1797465942.6010458,
+      "date": "2026-12-17",
+      "title": "Премьер Болгарии призвал сменить стратегию «мир через силу» на Украине",
+      "source": "РБК",
+      "original_title": "Премьер Болгарии призвал сменить стратегию «мир через силу» на Украине",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MakhGNEI0RUMtTFBNV3J2dTNUNVM5WlRnRk1pTGtLM0Q4TnE0ZGFSS2FmNy1ESjVFWnJqT3o3dHExdWpZdEkzRHdPV1dTUGRTMTd5MGR0blpfOVNlSWE3RFZoYXYyRWNOTkdtTzdLODXSAXtBVV95cUxNVzlxdzQtRzBTT1BvZmtndlhCX3BDSm1wMG1remtlYl9rMXJnTEd6bTN3Z0RmOWRKOUNVbjZJZ1ZxaEdoaVA4MGVmaXdMRWttN05tUnFqZVBlSE1ibDJBQ0RDMFRuVVU1SFloR0pLamhWUk5hV0JsZms3Tnc?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "6baf396f71a7435ae983db72",
+      "ts": 1797465944.1646469,
+      "date": "2026-12-17",
+      "title": "Зеленский ответил на предложение приехать в Москву для переговоров",
+      "source": "РБК",
+      "original_title": "Зеленский ответил на предложение приехать в Москву для переговоров",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSUVMQllVNWE2Rnp4Q19zOFlNVEprRE45VkIzeWdRdWlPclZQM0JBNDI0WVN5X1UzUDNCak5xN2RHYmdwbGRPaWZ0SC1UOU1TNi1jSjRRUzU3bXg2RFVvR21LcEVpYzV4QVVlQWxPQ0XSAXtBVV95cUxOcnNnN1R4N0pXbkYyc2Z4VkVlVWw0Zk82aHZndGhBVnFkQlJGZ3RsTXdzTXFwa21hT1ZLWlpCZVlSRHQwN1dtRzdIeElZU002YldzTUh1NEdsQ3pOTE5GM09kMUZuNEFFOHZBUENndDEzQ3FIdDY4dnRSUTg?oc=5",
+      "topic": "Дипломатия"
     }
   ],
   "daily_digest_date": "2026-12-16"
