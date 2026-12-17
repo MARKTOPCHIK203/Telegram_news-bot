@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "9fbbcbdf91e48c11d0461171",
-      "ts": 1794907996.2776806,
-      "date": "2026-11-17",
-      "title": "Минобороны раскрыло число сбитых ракет «Фламинго» и беспилотников",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "ae0acec17e30972d0f250efe",
       "ts": 1794908521.8144982,
       "date": "2026-11-17",
@@ -11451,6 +11443,16 @@
       "original_title": "Венгрия и Словакия сняли блокировку переговоров о вступлении Украины в ЕС",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82M3lPRU9fNVpvdThYSzFwTGdvQm9lYzA3ZWN4YjVZeFVaSS1TbWFGLW8wc1JDbFpGM29LajNwTGZhaGV2TUE4MUdCZmk2YlJudzZIeHlvNm9QMnBObWpaQW5MTDFWd9IBcEFVX3lxTE9TZVNBcVpCQk5nYlltQS1hVGMwR1hpQU5LRzF6ekN3Z2prLWxpenhveHZyRUswTUc4SDd6UmlaYkxkRldTWV9ySmtnWklXWENGRERfV2dRQzFicUF6SmRBNEI0TkFSTWdZVXliN0M2R0E?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "9fcf6e428116ddba794c082e",
+      "ts": 1797500257.2933261,
+      "date": "2026-12-17",
+      "title": "Лукашенко заявил об усталости от конфликта на Украине",
+      "source": "РБК",
+      "original_title": "Лукашенко заявил об усталости от конфликта на Украине",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzTmVEbENjeW1CMWYwcTJrd21zTkpvWV80WTFuTDNlbUZJMEFkZXB2TkdvVzRBSWRyNFc3el81cy14ZFNTNXZSenpiR3hVM3prMF9SbWhHbm1CcGl2dkVqWnlRQXR1ZUIyUUpwdTZJUDLSAXtBVV95cUxOUTNJZDRxaFk4RTFKNFZWdllHRVhoOUZRRW9ZUjZvVFJsdzBSTWN3V1dBdjZvbHNaLWhMVEFVdS1uVFQtTTNRSUF5Y2pEQmZ5RUpsdjVWd3J6cGtwbXU0VGc5YkZNUjJPWXNlUHlBSVM3emRQRFc3VVlhT1E?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-17"
