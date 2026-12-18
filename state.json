@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "5ff7bbfeb134da2fea68225e",
-      "ts": 1794981063.5776827,
-      "date": "2026-11-18",
-      "title": "Что рассказал Лавров о встрече Путина, Трампа, Си и переговорах по Украине",
-      "source": "Ведомости",
-      "topic": "Дипломатия"
-    },
-    {
-      "id": "2d8cb70a7d8dc41d7b9b90c0",
-      "ts": 1794981328.488859,
-      "date": "2026-11-18",
-      "title": "Четыре человека пострадали от атаки БПЛА на Кубань",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "e46a1f8448a57cc2a6e299aa",
       "ts": 1794981596.2089238,
       "date": "2026-11-18",
@@ -10990,6 +10974,16 @@
       "source": "РБК",
       "original_title": "Минобороны сообщило о поражении балочного моста в Запорожье",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrU0l1czNzdU5hNEdlMGNXR1pyZTFlQlNXLWg3U1V4MkFwNXlwYlVud1JNRmNjY1JkLU5TcjliNU83NVpmdkhyNmVSekNWSUVMbjl6T1JOMW93LXFTUDNxUjVhNUY5UdIBcEFVX3lxTFBreHVyUlltYXNac0lWWFRuZWZxeUVPTlFRZDVEUDRRN0N1aW9Tenk4XzJodUtSQ3YzWld2SUR3YThpUGp3ZHBjTkRuT0tHT1B1Q2llVGthSmQ3NU5LVmtENDEzdXp0R0oyWVNrdEhVLWc?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "c62a18f98a34b6a2a93ae2c0",
+      "ts": 1797573347.4820137,
+      "date": "2026-12-18",
+      "title": "Средства ПВО за ночь сбили 341 украинский дрон над регионами России",
+      "source": "РБК",
+      "original_title": "Средства ПВО за ночь сбили 341 украинский дрон над регионами России",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xUUh6R1NnWndqLVdVZnY2VlpVcEpBeXd5ZVkyUTVVRk5WQ2JKMlNQU3dyM3Nodlh4cmJVLUJEZVNWOVhtcFkxTTFneEM4VFhBaV9iMlpBUEdvSGVMVVhFZFg0aE5IQdIBcEFVX3lxTFAwem1EeFlRQUFINWNtX0F2aFowcWViMTBjVnJ1ZWhsMTV6dTB4cDNxOTV5YTBKcnpFNG1KSGk1cWlyZ2g3blVnMjZxRVl2NFd3aGNORHRFR2doWHFZT09GV09fYi0xc1lPaFF6QzQ3dFU?oc=5",
       "topic": "События"
     }
   ],
