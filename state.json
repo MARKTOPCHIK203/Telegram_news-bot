@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "fb778f0ef60efc7934f00b9b",
-      "ts": 1794989520.7872934,
-      "date": "2026-11-18",
-      "title": "Мэр Нарвы выступил против закрытия погранперехода на границе с Россией",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "742bb7968f06616f8986e1c1",
       "ts": 1794990046.7530444,
       "date": "2026-11-18",
@@ -10864,6 +10856,16 @@
       "source": "РБК",
       "original_title": "ФСБ задержала жителя Кабардино-Балкарии по делу о передаче данных Украине",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56LURCTGVzdW9hc0tLai1WRjlYaGF5TmhWUzFWOHRUdmljLU1lMzRzSlZXekNxdG53c3BxVXdoTUFZV3RoTEliSnVQUkhBU1pqdTJCSE1BUHpnQkdQMHdxbTVxUEtJUUxCb2hPQnZzRi1CUGpCMlpsUQ?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "18a20bc832f620fc6286eccd",
+      "ts": 1797581695.0554147,
+      "date": "2026-12-18",
+      "title": "Почти 60 тонн взрывчатки сгорело на складе в Киевской области",
+      "source": "РБК",
+      "original_title": "Почти 60 тонн взрывчатки сгорело на складе в Киевской области",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdGx6S0U1ZzQxR3ZzQUpxbG82SlA3ZjhUclFRMnVxLW1RQ3NFR0dZd0JKOWFEMkVQcHZkMjg3d3pxSUo1SlBrT2JhSGE2SDVOamJiQkxhaFNxOXBBU3lpMF8yc0Z3eVJLQTVjRXQzZXJOQkNlMHloVNIBcEFVX3lxTE5DQ2Vzd3RRMml4THE1blFNNS1fWHpUeGtFN05BTWRGUFFUSWlza2ZzWWdjTmljSTk5MG43ak1JVmVZU0hPbzRIbDZ4UmwyZjgtRmNyUjFOSHhsWkdiWXJiTmtINlBmVkRaazVqWmhXaVA?oc=5",
       "topic": "События"
     }
   ],
