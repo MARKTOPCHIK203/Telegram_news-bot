@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "f8b8de21b3eb7096449f9d70",
-      "ts": 1794982652.493599,
-      "date": "2026-11-18",
-      "title": "Путин и Си Цзиньпин продолжили переговоры в узком составе за рабочим завтраком",
-      "source": "Ведомости",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "a77159263e262d592b06099d",
       "ts": 1794982921.1313913,
       "date": "2026-11-18",
@@ -10953,6 +10945,16 @@
       "original_title": "Средства ПВО за ночь сбили 341 украинский дрон над регионами России",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xUUh6R1NnWndqLVdVZnY2VlpVcEpBeXd5ZVkyUTVVRk5WQ2JKMlNQU3dyM3Nodlh4cmJVLUJEZVNWOVhtcFkxTTFneEM4VFhBaV9iMlpBUEdvSGVMVVhFZFg0aE5IQdIBcEFVX3lxTFAwem1EeFlRQUFINWNtX0F2aFowcWViMTBjVnJ1ZWhsMTV6dTB4cDNxOTV5YTBKcnpFNG1KSGk1cWlyZ2g3blVnMjZxRVl2NFd3aGNORHRFR2doWHFZT09GV09fYi0xc1lPaFF6QzQ3dFU?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "2eff6b7071f6ec863241a857",
+      "ts": 1797574740.706589,
+      "date": "2026-12-18",
+      "title": "Российские военные поразили электроподстанцию в Луцке",
+      "source": "РБК",
+      "original_title": "Российские военные поразили электроподстанцию в Луцке",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56N0xyXzM5SWg2cUpabjVMc3RabU5TSVllN1B6NkQ2S2RmTnZhc0ZkREdzOWZQTVMtR0dSclk5OTY4eXB5Q2pQSjQ4UEQtQk8wY1pyWF9IVFljd3NVeVN5S2QtOC1md9IBcEFVX3lxTE1QYmtsa2ZCcldJdGpkbEpPaTh6TmRMWXNETzJ0S1pBTktDck1lT3VJU0FlSnR1TlZ4THZfX2dTczUwaTVadUdFQy12UEpKLThJYkdWbVowak1mSlhGZWdxVGNzZTRqTU1xU293eG5ER2g?oc=5",
+      "topic": "Энергетика"
     }
   ],
   "daily_digest_date": "2026-12-17"
