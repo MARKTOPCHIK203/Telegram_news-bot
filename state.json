@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "7f149146004eebe0657dd8c6",
-      "ts": 1795079869.1046147,
-      "date": "2026-11-19",
-      "title": "Военные заявили об ударах по объектам транспорта и энергетики Украины",
-      "source": "Интерфакс",
-      "topic": "Энергетика"
-    },
-    {
-      "id": "9bf763b0599e0b86d487237c",
-      "ts": 1795079870.0798466,
-      "date": "2026-11-19",
-      "title": "Трамп предложит обсудить на трехстороннем саммите Украину",
-      "source": "Интерфакс",
-      "topic": "События"
-    },
-    {
       "id": "aa0cb5090dfd6594b3135f9b",
       "ts": 1795080654.9831128,
       "date": "2026-11-19",
@@ -10308,6 +10292,16 @@
       "source": "BBC News Русская служба",
       "original_title": "Американцу девять раз назначали дату казни, ему трижды давали последнюю трапезу. Теперь он вышел на свободу",
       "link": "https://www.bbc.com/russian/articles/crlyeydpz11xo?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
+    },
+    {
+      "id": "73fdfd660e1fabaedcb5d908",
+      "ts": 1797671887.5902553,
+      "date": "2026-12-19",
+      "title": "Политолог Рар увидел в позиции Киева согласие с давлением США",
+      "source": "РБК",
+      "original_title": "Политолог Рар увидел в позиции Киева согласие с давлением США",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6M2s2RUE2bmR4YWg0a0NVRDFidU1iMGswajFfRlpyN0xYcElPS2xmUUlXYjN3TGlOQXM4Z0tUTVdQMy1uc2JVbk1zZzk5UnpfdVN1NzY0RnpZaXZBQ0oxX2lBMEtpek4yTzg0YlZ3Yk3SAXtBVV95cUxQSlRSeUhQT19XbWYteV9ieF95RjZKYUNIWm5HeDVBQTRUdXVsX2FUQU4xaXBoNXNVREp5ajBrcm5HanRtczhBT0lBSGRBamVxcmdfSnVXZ0hhaUtKVExXV3J4MHBiZThielY4UFFVdGlWV3NUZEZhZlpsWjg?oc=5",
       "topic": "События"
     }
   ],
