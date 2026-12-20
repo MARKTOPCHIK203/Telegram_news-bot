@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "fd682a74ce4e4a48b2836a04",
-      "ts": 1795138361.4339006,
-      "date": "2026-11-20",
-      "title": "СМИ: Трамп призвал лидеров ЕС и Зеленского заключить сделку с Россией",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
       "id": "45f7b1ea51c61c7fe193031a",
       "ts": 1795138630.6809556,
       "date": "2026-11-20",
@@ -9898,6 +9890,16 @@
       "source": "РБК",
       "original_title": "Дмитриев сообщил о своем визите в Ватикан",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81U0E5TEJQaXh4RklpYzBZRjN6dU44MGtQaHZQQVJrRTMtVDBxb001NUtiM25fblZKTExUWlNUYTZXT0pGSHNhbW94TVNzMVVYeWVBSHI5LUpic1IxNXFOU3FTckUyMks0UUd4NVRFTHZ0VzFCbmMyR9IBcEFVX3lxTFBFdlZtSnFaS0VVTDFFemtBdHVsSVlYT1M3LWh3UmJxQTF5OVZWSTBOdXpMYmpBaHY1M21vLWZIeXlHcFRJdlhSeGd3cjh5czBSN3ZGZVJrYnREOW85ZUdjVF9Pa0tJMXl1cVpYYkRJZDE?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "74f10ab757236ea627b34c79",
+      "ts": 1797730597.453039,
+      "date": "2026-12-20",
+      "title": "Украинский омбудсмен сообщил о возбуждении 115 уголовных дел против ТЦК",
+      "source": "РБК",
+      "original_title": "Украинский омбудсмен сообщил о возбуждении 115 уголовных дел против ТЦК",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YWGpqLWFEQU1KRHVxU3dUYW9MeXQyaGQwSVZkeGJuT3kzWHNZZXlta3lYT2U0T2Z1OFU2b0ZSa0g2bGx6SU50bTZTS09UQ0M3S2dVTnh6SndFZHJwd3dmdXlUYlBBU0tCX250aUFSdXhodU1tQUdoMdIBcEFVX3lxTE5HNzAtZjItMGh1SHhDamh1Wk1HR1ZNRjhHMDltVEVsaGNwUGh5cWtvYVBwYUZEcjJwWWtZWkRCOW05UGRUTHQzNnBienFud3JiWURoX3ctTWNXV3lybWVFSGplSlUzb1VYN0xIaHdOd04?oc=5",
       "topic": "События"
     }
   ],
