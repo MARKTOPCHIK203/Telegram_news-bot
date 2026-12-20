@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "e81e8c4a0f6ad78e72e1e37e",
-      "ts": 1795154057.052427,
-      "date": "2026-11-20",
-      "title": "Минобороны заявило о массированном ударе по целям на Украине",
-      "source": "Интерфакс",
-      "topic": "События"
-    },
-    {
       "id": "9fca7006f3f1404658a82167",
       "ts": 1795154319.4841208,
       "date": "2026-11-20",
@@ -9704,6 +9696,16 @@
       "source": "BBC News Русская служба",
       "original_title": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
       "link": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
+    },
+    {
+      "id": "08f06fc25c4cb599ad5bf167",
+      "ts": 1797746257.6990123,
+      "date": "2026-12-20",
+      "title": "Аксенов сообщил о новой атаке ВСУ на Крымский мост",
+      "source": "РБК",
+      "original_title": "Аксенов сообщил о новой атаке ВСУ на Крымский мост",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcHZVc2xIelJUTjNEay1pY2hya3hOb3dxaUx1X1JmeHFxZ0U0VGtCelZnSnBnT19XYU4xR0N1QTBqVGhZZ19JQzRjZTNLQ3l2cFlqcHNYbFpVa1NQekVqcXRGdlZWUDRqdG8zU1FFWHY5NHJjT1ZzZEVLZFE1NTlnNzMza9IBe0FVX3lxTFBhMmNuNWM1YXlsT29uTld0UUZNUERReUlKSnNyTWhRN1I5clh3cmkyN01IWndNVlM2cHFjWl9kbG9PTEJCUUhZYTdKaFo5bzRra0ZYQmYwTTRPRExQaWEydlQ4aVg1dU1KazN2R1oxR2xFMnh0bmZEMGMxSQ?oc=5",
       "topic": "События"
     }
   ],
