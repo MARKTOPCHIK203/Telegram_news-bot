@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "ff94706e9155c3fe489cfd7d",
-      "ts": 1795160205.3823771,
-      "date": "2026-11-20",
-      "title": "Рябков назвал неприемлемым для РФ даже \"квазичленство\" Украины в НАТО",
-      "source": "Интерфакс",
-      "topic": "События"
-    },
-    {
       "id": "a868731da5e99c5b88cd2746",
       "ts": 1795160481.3806083,
       "date": "2026-11-20",
@@ -9566,6 +9558,16 @@
       "source": "РБК",
       "original_title": "Минтранс сообщил, что специалисты проверяют Крымский мост после атаки",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZ3lnUlF4dW84dEpMZGFVRjcwWTZiOE9pR2RiZUZpc1ZQYUs4UmhMc2k5Qy1KX0VtTVBxbDhUREJzTjNiakZtdm1nMnZySmlUMTJUcmV4d3FidWpEYW82akNjZzA3Zw?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "37dd7ef42c644931902ce5c0",
+      "ts": 1797752303.503565,
+      "date": "2026-12-20",
+      "title": "FT узнала о трудностях Украины с выбором посла в США",
+      "source": "РБК",
+      "original_title": "FT узнала о трудностях Украины с выбором посла в США",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUlZNGpXeUw1QTBfdFpJMEl3WWhOcVE0OVUtQnVLRVpHSS1kTnBZazhQeGk4V0kxRlVQQWZBUGNHZ1psYld4NkdudFp1V0VUNHNRTktHQU9kUTBBcDVSTkc5Tml6dnRBN2E5OXZYQldYYmVkcm95dFlmYUhlUlFKekNvYw?oc=5",
       "topic": "События"
     }
   ],
