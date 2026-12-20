@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "2eddde8d9498f17f0aa93ff5",
-      "ts": 1795160745.6084063,
-      "date": "2026-11-20",
-      "title": "В МИДе не увидели большой разницы между вступлением Украины в ЕС и НАТО",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
-      "id": "4d86c96d01321afa665b1a3c",
-      "ts": 1795160746.4834778,
-      "date": "2026-11-20",
-      "title": "Силы ПВО за ночь сбили 310 украинских беспилотников над регионами России",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "fffd756c0ea74b3773243fda",
       "ts": 1795161271.7055726,
       "date": "2026-11-20",
@@ -9552,6 +9536,16 @@
       "source": "РБК",
       "original_title": "FT узнала о трудностях Украины с выбором посла в США",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUlZNGpXeUw1QTBfdFpJMEl3WWhOcVE0OVUtQnVLRVpHSS1kTnBZazhQeGk4V0kxRlVQQWZBUGNHZ1psYld4NkdudFp1V0VUNHNRTktHQU9kUTBBcDVSTkc5Tml6dnRBN2E5OXZYQldYYmVkcm95dFlmYUhlUlFKekNvYw?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "ca6f90937f106b87ec626c85",
+      "ts": 1797752849.812263,
+      "date": "2026-12-20",
+      "title": "WSJ узнала, что Кушнер предложил Европе ради прекращения огня на Украине",
+      "source": "РБК",
+      "original_title": "WSJ узнала, что Кушнер предложил Европе ради прекращения огня на Украине",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTmVfWnJWaXlYWGxOQW5sUW5BakRZVC1VREdSVUJaN1Eyd2NyaTdiME9HMnBWOWo2bm5pNUpYekxOTnhDMnphN0h6Ym4zTkhOMjZFOUlrLW5MZ3EtTE1nTENHRnVGTk1GWVdGWFotVUpRUkNUSXBtRS00T09hMndLblZGSdIBe0FVX3lxTE9nb2Y0MXJaSDNmYU9POTB6RUQyZjBiaFloM2pBX2FueUNZSkFkTEcwMnZxV3liYU9CZGhhQUJONEVMcVBLa0FfMERmdGtwcG5LSjBadks2dHY2U09Mb1NVTUpGTTNWc0NfMUZndDZ4bnpnbFZzVmQzTllEOA?oc=5",
       "topic": "События"
     }
   ],
