@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "1dc68d3edecd3d78825398f7",
-      "ts": 1795254127.5008423,
-      "date": "2026-11-21",
-      "title": "Эпидемия отгулов, контракты с семьей и атаки хакеров: к чему привел релиз GTA VI",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "379eecee80efbe80670ff79d",
       "ts": 1795254391.4380498,
       "date": "2026-11-21",
@@ -8872,6 +8864,16 @@
       "source": "РБК",
       "original_title": "Глава МИД Украины подтвердил получение заявления об увольнении Залужного",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4TXk3NVU3LWV1SmFiT3JSVHpZc0w2N2ZJR0EzY1h0YXdELVhVeG42VnM0bGkycGxNT01lblptLVFkUWdmTkV5YjR2NGZlTFFMekYtZmJfLUlVeEZjUmVKd2FZSGVmd9IBcEFVX3lxTE9LVUpsTVFpQUcyQjA0dm54d1M2UGFZaWdzVkRjRmd3enhuMHFhaFZ2bEFqWnJQQWJFOVIyS3JnWGZQM05HbE9EdFhsSjcwZWE2NW5FSVBLTU42c1RoSVJUZFNJZ0hhZ1gwOEtzWVBtN1c?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "d224184e7c639587f5316e73",
+      "ts": 1797846373.193007,
+      "date": "2026-12-21",
+      "title": "Европейские следователи прибывает в Сербию, чтобы помочь установить причину взрыва на военном заводе в Бариче",
+      "source": "BBC News Русская служба",
+      "original_title": "Европейские следователи прибывает в Сербию, чтобы помочь установить причину взрыва на военном заводе в Бариче",
+      "link": "https://www.bbc.com/russian/articles/cwkgg2lnp9m4o?at_medium=RSS&at_campaign=rss",
       "topic": "События"
     }
   ],
