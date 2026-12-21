@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "0c9269b3551ea72d0e387584",
-      "ts": 1795243010.839734,
-      "date": "2026-11-21",
-      "title": "Минобороны назвало цели ночных ударов по Украине",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "b91afd328c7755b6396e3f54",
       "ts": 1795243539.0112932,
       "date": "2026-11-21",
@@ -8954,6 +8946,16 @@
       "source": "РБК",
       "original_title": "Минобороны сообщило о поражении вантового моста в Запорожье",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbm1FLW5BV0RhQlVVUC1VOXpMZ3V0QWgxMGRmSkQ3eGxaSDVJMGVNd05YSjI1WWhkVEJTa1FYdU9SWGJrNHBldXRpckFhejdEckFGdXYyNUNzamJHUjVyaGdpV2hyMnBSNU1DdGNQblRZV20za29aS3dKOA?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "5f36a7452e6563173e75214b",
+      "ts": 1797835261.9598813,
+      "date": "2026-12-21",
+      "title": "В МИД России выразили тревогу из-за концентрации ВСУ у Приднестровья",
+      "source": "РБК",
+      "original_title": "В МИД России выразили тревогу из-за концентрации ВСУ у Приднестровья",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qSWlTQ0hxMmhaUkp4aV9wU3pfb3M2c2s0ZnFCSjY5QzdMQVQzWW5iOXlHdXBsUndBX21CdXlVMTBZclhodFNoMTRFOGxwN2RqMHV1MktOZkhsMEFERmphTWFRcExpQQ?oc=5",
       "topic": "События"
     }
   ],
