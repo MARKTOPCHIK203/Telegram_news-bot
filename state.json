@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "d1542b29fe89fb0c3e5bca27",
-      "ts": 1795253866.5249329,
-      "date": "2026-11-21",
-      "title": "Военными РФ нанесены удары по объектам энергетики и транспорта Украины",
-      "source": "Интерфакс",
-      "topic": "Энергетика"
-    },
-    {
-      "id": "3302f80d8dfca15ccd10e108",
-      "ts": 1795253867.462593,
-      "date": "2026-11-21",
-      "title": "Администрация Трампа ускоряет переговоры о завершении войны в Украине – FT",
-      "source": "Forbes.ua",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "1dc68d3edecd3d78825398f7",
       "ts": 1795254127.5008423,
       "date": "2026-11-21",
@@ -8878,6 +8862,16 @@
       "source": "РБК",
       "original_title": "Кушнер призвал продолжить усилия по урегулированию на Украине",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lcHEzc0M2TkExYjR6Y0NYVDdTQ2duN01WMTlUVnl4aG1hNzQtaW1BaWJPNWhrWDhRNTEybmpKV2UzNTFRbjA4MkVDUG4zdk1RYklxNnM2WFNEZndSYy1hWEtFZGhWUdIBcEFVX3lxTE9CdVRGMDNHc2xscjZVZVBYNVZ6V2EtYjUxZEszOHI1cnRhNXpIMEdYMVA3NnRkaWpUdFhjYzFpc1FGYmFSLXBRMXgxaEJwVENaaFF5R0xfUElPYmlOYzNqS0VHLUlwVkFpQVM0RldRalI?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "2d1ded08c3e74a2b45895d85",
+      "ts": 1797846093.569701,
+      "date": "2026-12-21",
+      "title": "Глава МИД Украины подтвердил получение заявления об увольнении Залужного",
+      "source": "РБК",
+      "original_title": "Глава МИД Украины подтвердил получение заявления об увольнении Залужного",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4TXk3NVU3LWV1SmFiT3JSVHpZc0w2N2ZJR0EzY1h0YXdELVhVeG42VnM0bGkycGxNT01lblptLVFkUWdmTkV5YjR2NGZlTFFMekYtZmJfLUlVeEZjUmVKd2FZSGVmd9IBcEFVX3lxTE9LVUpsTVFpQUcyQjA0dm54d1M2UGFZaWdzVkRjRmd3enhuMHFhaFZ2bEFqWnJQQWJFOVIyS3JnWGZQM05HbE9EdFhsSjcwZWE2NW5FSVBLTU42c1RoSVJUZFNJZ0hhZ1gwOEtzWVBtN1c?oc=5",
       "topic": "События"
     }
   ],
