@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "95016d7fb784441b1758c135",
-      "ts": 1795252809.1272655,
-      "date": "2026-11-21",
-      "title": "Липцы, Северск, Харьков: хорошие и плохие новости фронта СВО 21 ноября",
-      "source": "NEWS.ru",
-      "topic": "События"
-    },
-    {
-      "id": "eef691160137b68fc5a79a55",
-      "ts": 1795252810.1019213,
-      "date": "2026-11-21",
-      "title": "Путин вспомнил слова Александра II и фон Миниха об управлении Россией",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
       "id": "3469b2e0b7250b779e265b8d",
       "ts": 1795253078.560599,
       "date": "2026-11-21",
@@ -8908,6 +8892,16 @@
       "source": "РБК",
       "original_title": "В Норвегии задумались о запуске железорудного рудника у границы с Россией",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96UUsyZzdiU1dkR19kVFZ0N3plN1p3ZnRoMEZvbTJ3WTdwZXZwRUttS201X3ZreDNtaWFQanVtUVN6OXBhVlVoSWc1V3FWNnJ5UzJnVWRvWk95YlEtNk52UHNxMVhmek0tTHREREFTVE1hSWJKRF9nN1lQSdIBcEFVX3lxTE9JWWlJZzRmOUR0WHRzOXZPRGJQdkljd3NkZjBlSm41b0R5M2FSMTlJb1dHQWdWUEVtYjZNcUhsRmM2V1I3eHhNdUR0S3c5YWx0OGd5S3FVUUF5eU5fOUpNYmdkMFJfSU9acy05TFVJbDc?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "c265f97bdab658159627e738",
+      "ts": 1797844971.2438333,
+      "date": "2026-12-21",
+      "title": "Кушнер призвал продолжить усилия по урегулированию на Украине",
+      "source": "РБК",
+      "original_title": "Кушнер призвал продолжить усилия по урегулированию на Украине",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lcHEzc0M2TkExYjR6Y0NYVDdTQ2duN01WMTlUVnl4aG1hNzQtaW1BaWJPNWhrWDhRNTEybmpKV2UzNTFRbjA4MkVDUG4zdk1RYklxNnM2WFNEZndSYy1hWEtFZGhWUdIBcEFVX3lxTE9CdVRGMDNHc2xscjZVZVBYNVZ6V2EtYjUxZEszOHI1cnRhNXpIMEdYMVA3NnRkaWpUdFhjYzFpc1FGYmFSLXBRMXgxaEJwVENaaFF5R0xfUElPYmlOYzNqS0VHLUlwVkFpQVM0RldRalI?oc=5",
       "topic": "События"
     }
   ],
