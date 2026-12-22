@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "a235092fc15acb1871fc1d94",
-      "ts": 1795343807.111632,
-      "date": "2026-11-22",
-      "title": "Финляндия заявила об эвакуации экипажа с российского сухогруза",
-      "source": "РБК",
-      "topic": "События"
-    },
-    {
-      "id": "bceedd5d51218dff6a5a1623",
-      "ts": 1795343808.0249116,
-      "date": "2026-11-22",
-      "title": "ВС РФ сорвали ротацию ВСУ и уничтожили две украинские ББМ: карта СВО к 22 ноября",
-      "source": "URA.RU",
-      "topic": "События"
-    },
-    {
       "id": "a5b15408af64abff5088b4ed",
       "ts": 1795347746.5459156,
       "date": "2026-11-22",
@@ -8274,6 +8258,16 @@
       "source": "РБК",
       "original_title": "Пенсионеров из России и Белоруссии лишили бесплатного проезда в Риге",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Pd3BCV05lUV9aY2VqRGFpWEgwVldvRzZ5dXJYOGNEdW4tbnVBOVc2eW9Ka3UtbEw0MmZvbE9DWURwbTRPZFJ0YUF2bmRzU0cyQm05ZWE3NHd5RWtQcVhNNHQzczZCQdIBcEFVX3lxTE5aSEREMkhhdVNJMF81aHF0Z1lYZFJ2QzNnV0N1M1RIU3JSY0hCbzdlMkVoX18wdkdGTTR0YW9lXzRzNWlSMEhrc29DV0xTVUEzc2tOMndndlVkaGR4LTg2OHBYUWpIM3hQSzJnZkRJajY?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "37a9b5995aab912bedcafb66",
+      "ts": 1797936259.2934072,
+      "date": "2026-12-22",
+      "title": "Дмитрий Кулеба: Правильный вопрос — не «Когда закончится война в Украине?», а «Когда начнется война в Европе?»",
+      "source": "BBC News Русская служба",
+      "original_title": "Дмитрий Кулеба: Правильный вопрос — не «Когда закончится война в Украине?», а «Когда начнется война в Европе?»",
+      "link": "https://www.bbc.com/russian/articles/cwlyylrk38pzo?at_medium=RSS&at_campaign=rss",
       "topic": "События"
     }
   ],
