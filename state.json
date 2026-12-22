@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "ec4262fc731f59b5b74b416e",
-      "ts": 1795328571.6534574,
-      "date": "2026-11-22",
-      "title": "Минобороны РФ сообщило об уничтожении за ночь 170 дронов ВСУ",
-      "source": "Интерфакс",
-      "topic": "События"
-    },
-    {
-      "id": "d70289d14f7ce51643b072fe",
-      "ts": 1795328572.536768,
-      "date": "2026-11-22",
-      "title": "Армия России ударила по электроподстанции в Виннице",
-      "source": "РБК",
-      "topic": "Энергетика"
-    },
-    {
       "id": "d8430a00db013c844e08d846",
       "ts": 1795329365.7977254,
       "date": "2026-11-22",
@@ -8488,6 +8472,16 @@
       "source": "РБК",
       "original_title": "Сибига назвал «позором» задержки поставок ракет для Patriot Украине",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NdVNYM3hTTzE2bnJYdGpKVDZsTkVrVWd3TTVGeGlVNGRaZk82WkpST3F4X1F0QVRyM1F0NWI4M1U4UlpIRGx6WjNRVHl1MUlKQWEyZUJQMVY4WENaWjhLS1NsRUdXZjEwLXFXM3cxaHQtVDVpN0HSAXBBVV95cUxPZlFmUWE0VDIyRU84U1FVV0xDdlRGdUxRbUVERU1LVGRWM1V3eGNneDZsWWQ1MDRRUVpWQU9kWUE0bmZ1NVBzMjNiRjVMSnZuVWlHZ25WMUhtR0NUcUt2VmVrcEVQN09uWTVZUzlObmRU?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "a600fd27450f9b17d0dd7ddb",
+      "ts": 1797920719.072005,
+      "date": "2026-12-22",
+      "title": "Сальдо сообщил о ночной атаке ВСУ на мост на Арабатской стрелке",
+      "source": "РБК",
+      "original_title": "Сальдо сообщил о ночной атаке ВСУ на мост на Арабатской стрелке",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd2hiU1dieDNCZHJuTTYyQ1M5ckxsN29nTDloMFl1UWllZTNuUE1uVzQ4VlJfSlZ1THFPbjQ1NzNJQ2wxVGlRdVlwY3hZbFpWM3p6VXhMQnhNVkxtNTRaRGlBSU53QQ?oc=5",
       "topic": "События"
     }
   ],
