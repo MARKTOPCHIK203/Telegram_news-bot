@@ -1,14 +1,6 @@
 {
   "posts": [
     {
-      "id": "482c88799179e7cb4046ae08",
-      "ts": 1795329627.2961419,
-      "date": "2026-11-22",
-      "title": "WSJ: оборонная промышленность Украины достигла своего предела",
-      "source": "Ведомости",
-      "topic": "События"
-    },
-    {
       "id": "3ea18d30f97ee6df95f6511a",
       "ts": 1795330414.7905455,
       "date": "2026-11-22",
@@ -8474,6 +8466,16 @@
       "source": "РБК",
       "original_title": "Сальдо сообщил о ночной атаке ВСУ на мост на Арабатской стрелке",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd2hiU1dieDNCZHJuTTYyQ1M5ckxsN29nTDloMFl1UWllZTNuUE1uVzQ4VlJfSlZ1THFPbjQ1NzNJQ2wxVGlRdVlwY3hZbFpWM3p6VXhMQnhNVkxtNTRaRGlBSU53QQ?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "c515e01c97b44527d3cfc618",
+      "ts": 1797921833.3666105,
+      "date": "2026-12-22",
+      "title": "Минобороны заявило об ударе по мосту Преображенского в Запорожье",
+      "source": "РБК",
+      "original_title": "Минобороны заявило об ударе по мосту Преображенского в Запорожье",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1TGtrS0NzYnZUU2FnbEF4YWw2aDlzb092NHE5NzhaNDA1SkYzczNkU3RHYlZ0eDVMTW5aekJnVzI0UC1ETGVmeUF3Vm4taENpRVVaeko2dGRZYVJrZzJQbEdNOFZHQjRDcU4zQmlpOVdFN3o0SlVQTtIBcEFVX3lxTFBxalF2amVscDRDUTdsR1Z4SnhPeHZqVnB0TEdRc2dMYlNtSGRYdnVqeWhtMnFVYmh3ZDdNU2F6Zmh6ZVIyR0xSNmVORjZvZzdzcjlzX3hmQnBLRDJLbXk5ZEtiV0hXYks5eWRDREwzWEw?oc=5",
       "topic": "События"
     }
   ],
