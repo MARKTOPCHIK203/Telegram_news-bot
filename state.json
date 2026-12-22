@@ -1,30 +1,6 @@
 {
   "posts": [
     {
-      "id": "1825c64e48eb57b4547a6892",
-      "ts": 1795305968.1984556,
-      "date": "2026-11-22",
-      "title": "В Днепропетровске прогремели взрывы",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
-      "id": "190e35ee03c47fe03bc2421f",
-      "ts": 1795305969.0771804,
-      "date": "2026-11-22",
-      "title": "\"На совести Зеленского\". В Киеве пришли в ужас от российских ударов",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
-      "id": "4f6c7cba7aae03be1e0e1a88",
-      "ts": 1795305969.9652643,
-      "date": "2026-11-22",
-      "title": "В Брянской области мужчина пострадал при атаке ВСУ на частный дом",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
       "id": "f16d0dd888ca3bd716d2a0ab",
       "ts": 1795306234.811363,
       "date": "2026-11-22",
@@ -8737,6 +8713,16 @@
       "original_title": "Politico рассказало о «красном флаге» для ЕС в переговорах с Россией",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jTVRtdUZYUGN0VDkyN2NPd091T2RHM2gzRmd2OHNSRjNual9zWEUwYlFlamRreFZqWHU0QUI4b1RCQnpzd29CeFhtZXpsVGo4NWV6WlZtQmtwNkhGVVJfcGRBUjlfTTVaRTVKYWdURTjSAXtBVV95cUxQdzUyQkMzT1NIZWI3N0FNaXRuYXJRWktBT1NkZlA3dHY5NDVDaEZOQmZ3ZDdlY3FDR241dl9VVjRVN1hhQnkyX1ByOWFGZ3oydF9RSk00T3o0TWF2bDg0dkhkdDc3SmtSRWFqeEltODRyQk1PUDdSMVhsLVk?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "d0265964724661dedd0e312f",
+      "ts": 1797898074.5535963,
+      "date": "2026-12-22",
+      "title": "В Латвии призвали магазины отказаться от товаров из России и Белоруссии",
+      "source": "РБК",
+      "original_title": "В Латвии призвали магазины отказаться от товаров из России и Белоруссии",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13dUhOOF8zcXE1alNpU2FhV3BxVGdoY20yTWs4aU1kN0cyYjQ4N2xOMEtITXNDSElGbl9SNjZnVEl2Zy10VUVORmYxVnBVMkl5M09GSFE1NnNzeXlMM1lXYU5Ka1U4RjhTUzJTRlNabzdHSlZKdEdRaQ?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-21"
