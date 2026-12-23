@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "4bd5b83696668ed731406761",
-      "ts": 1795392067.4461448,
-      "date": "2026-11-23",
-      "title": "Зеленский ведет Украину к капитуляции, заявила Мендель",
-      "source": "РИА Новости",
-      "topic": "События"
-    },
-    {
-      "id": "ad1d2f8e2732a5e70361ab07",
-      "ts": 1795392068.5268517,
-      "date": "2026-11-23",
-      "title": "Что происходит с участием Европы в переговорах по Украине",
-      "source": "Ведомости",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "d8f514c473874a944854a0c7",
       "ts": 1795392334.1079059,
       "date": "2026-11-23",
@@ -8191,6 +8175,16 @@
       "original_title": "МВФ одобрил новый пакет помощи для Украины на $1,6 млрд",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44MkhWZ0J1ZHl0YTd5RllPbUtIQ2haNXR0bndaN3NHREtlRXo0X1U1VUZHSUxCdGxnci1hTkU3cnRzU0xfLXVOb20yN0NGLTdoSkVaMTFqRWFDbzluWkNETWFCZnFBWUpmMExzVUltNjMtSmVEeWFydg?oc=5",
       "topic": "Международные события"
+    },
+    {
+      "id": "2f5599fd54215f71fc90fab6",
+      "ts": 1797984142.826345,
+      "date": "2026-12-23",
+      "title": "Рим опроверг данные о планах передать Киеву основной истребитель Европы",
+      "source": "РБК",
+      "original_title": "Рим опроверг данные о планах передать Киеву основной истребитель Европы",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kY2JDeGo2Y2hfbkJXU3hDZXhEdGZueVgtYkZYWXU1aVBnNUh4ZGNUWjZPTE5PLVFsclZTN2tnT2o5QXhhaVJhbGtIZG1SNkgzQ3MyTGhLYUpPSGZoaUpsTHNXQUJ4YnJrRm9scDVMb0_SAXtBVV95cUxPTlAzRU44dkpGUnVYMzZVeVRyWGhkbjVjblBPOUFyT0N0bHp3TGdDWV9tRlJGb0VQZHlhZHMycVFDVXdpS1V6Tlg0U25JcFRhX0t6OWJnajZJTENoNTJxVDBLYkt4aTY1ZVdvUXZoa1ViRS1jUWhJc2xuVjA?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-22"
