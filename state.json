@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "9e763c525e6f96d106221b07",
-      "ts": 1795458528.9371717,
-      "date": "2026-11-23",
-      "title": "В Минобороны подсчитали сбитые дроны за 12 часов над Россией",
-      "source": "NEWS.ru",
-      "original_title": "В Минобороны подсчитали сбитые дроны за 12 часов над Россией",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd3p3aFBpVGRONUtiQml0THZJX3lLNXhRQXFoLVRCTmlFOHJOQTRTNXpxSjRzQ2VxRWJlVFg5YlBlZVBERGRLdVByTXFsd3VjdWZoRksycTNzb1pmdFNyWWh0VlFrX2F5VC0xVENzN3RUeUVndlRFTElfRWgybHJRS2VaVFltclpuZnZrUnFB0gGTAUFVX3lxTE1EdkkzOGp0R1VWaXBqT2NuYUd6R28tanAxWmtGVDZlcHJUVXFtQjdDamhvMXctLXFRR3NOdG16T3BicklucFh3YjIxVVF5M0FHeFRDb0UtcGpNandsZFJpMndwT2txRFdhVnZ5Y1VnMVhIcEFRaXptWHhGSW91ejRJU2tUMkJRdmRPanFkSWtPUkJ6OA?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "50bdf704073ad02fdaac5fbd",
       "ts": 1795459319.4639406,
       "date": "2026-11-23",
@@ -7538,6 +7528,26 @@
       "source": "РБК",
       "original_title": "Финские ВВС сбили над страной неопознанный дрон",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelcxRHNyVVl5a0R4RlJYcEhCMmNZcXBzT1h1SjR6VUY0ZHprRUphYW0wOUhRenBoOXE1RVBWa0xacXRFUzd6bFhEbkFSLUJtLVliZWprM0xLQXZUdm5iNDhwa3BnZlJWUFhGS2xNbDhMVmF0TXZSSjMyLVJCUEJoUtIBe0FVX3lxTE9aeHdLaUlNcE5QOWxxVk16WHA4S2RrSUVaNTlzT0ZrbFpLcHJSUEpmcVdxYk9zY21qOElONE1VSkljNEVXeDhFMjZlV3VxSW16XzRhUzNqZUJxd3NJM1JEV0tVT3luS2U0Rm5OWldBVWNEbFY4eS1XeEtZaw?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "5334ffa0333970001c328661",
+      "ts": 1798050642.0758553,
+      "date": "2026-12-23",
+      "title": "Россия ударила по ГЭС и двум мостам в Киеве",
+      "source": "РБК",
+      "original_title": "Россия ударила по ГЭС и двум мостам в Киеве",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fcUtjWl83XzNBbkJIQ3lBVTZ5MFpYWTNRUkJaSElOWFFVN0ZrNEs4OXF0LThPRlF6UktnUHJnNUQyZndnZkUxWEZLM3ZXLXZVcTJURjk2alhiM3RxZm1adzFnRzNIRHFLSkhJd1VSTFA?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "15ef5c7f118b640b248a1b38",
+      "ts": 1798050642.7867799,
+      "date": "2026-12-23",
+      "title": "В Финляндии сообщили о пересекшем восточную границу дроне",
+      "source": "РБК",
+      "original_title": "В Финляндии сообщили о пересекшем восточную границу дроне",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenFNRFRBZW0yTGliOERMaHM3VVBFV0NSMXpuUU1CTGFTZU9SOXpUSnBSWVdKdWpoRXJRN1VFbnV1T1dUdUk1QkU2Z2JnY296VUJNdTYwM0tOay1XQ1ltWThSaEFXX01PS2FrTW5uakJBa19EN2FVUElfS09WSG1tYW12Yw?oc=5",
       "topic": "События"
     }
   ],
