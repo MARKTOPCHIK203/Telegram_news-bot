@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "7173e85171a1adc8902ac552",
-      "ts": 1795539238.8660052,
-      "date": "2026-11-24",
-      "title": "Новая страница в отношениях Украины и Венгрии: Петер Мадьяр приехал в Закарпатье на встречу с Зеленским",
-      "source": "BBC News Русская служба",
-      "original_title": "Новая страница в отношениях Украины и Венгрии: Петер Мадьяр приехал в Закарпатье на встречу с Зеленским",
-      "link": "https://www.bbc.com/russian/articles/ckd61gqwq25go?at_medium=RSS&at_campaign=rss",
-      "topic": "События"
-    },
-    {
       "id": "1db326c7613abe9ee719fbe1",
       "ts": 1795542990.4515543,
       "date": "2026-11-24",
@@ -6879,6 +6869,26 @@
       "original_title": "Путин объяснил, почему мирное соглашение с Украиной может быть оспорено",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOV9SeEJqYnBfWVdHUUxrbXVrRDFpQzZ0ck10bTBJQlgwenFUb2hNZTNyeGM2MFhhVHdCUUwySWo1SkdhTzFiNnp1dGt2cXhFODR2N1JJUkd4NnQ1TTI5WTdwUEFnN1BKdm9ncE1QWVY2Z19IcUU3YzZ2Q2V5TWNZbUYwd9IBe0FVX3lxTE1fa0N4SEhWbXRReXA4Yl93enFIWkhSdDM2VkdZNDkwZnVza1Y3Q21VN1lDN1R3SGVuWTlkS1QxdEZNRDgyV1NjaWI2QzFabzRjZlUxdGd4dTdsVEFjQ25ISnZHbXRfdU5jcFlVdHV1NlNwbWpJMzd0TUpRZw?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "8ada65e337c3a3a332809605",
+      "ts": 1798131328.5814338,
+      "date": "2026-12-24",
+      "title": "Путин назвал «непростой» задачу по освобождению оставшейся части ДНР",
+      "source": "РБК",
+      "original_title": "Путин назвал «непростой» задачу по освобождению оставшейся части ДНР",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KM1F1cFBxS1g1UFZwTEZFcnM0X1loWTZTOV9Ba1NzTXZDZFo0NmRJVkpHUnFaaHhlTTlHMmNGZVA2bVV6ckRYWHpyZzYtMjJrSVQxUkxVemRuM0d0bjRpbHM5eG1vdw?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "8cc83cd5e04d32a451a51d21",
+      "ts": 1798131329.3339865,
+      "date": "2026-12-24",
+      "title": "Путин напомнил, как председателя КС Украины не пустили на работу",
+      "source": "РБК",
+      "original_title": "Путин напомнил, как председателя КС Украины не пустили на работу",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93Qy1IWGV1UjQ1dklWLVg1eHBWcnBoZnJKNFk1T0trbS1RZTEzcDN0TnNhUENDSnBadmxYei1YU1gxcXB2NXJqMWdJTVhlTjBjX2FKU01RdDh4SVVHQ3h4XzIzMFRCQdIBcEFVX3lxTE50aGNHSWd5a2xES2lVbHh5VTBVNXViOFhCX0ZxWnRLZngzRnFJQzhXV1kxR2k1ekcwcmNjRkhLYWhORHd0MkdpWXZfalNzZFE5OFBHSGQ5YVFURmFXbnVlUE5oQ1hCcWZvVTZfaFNOcXU?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-24"
