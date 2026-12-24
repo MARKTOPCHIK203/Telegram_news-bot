@@ -1,26 +1,6 @@
 {
   "posts": [
     {
-      "id": "c8f78109eec5392f8feb17da",
-      "ts": 1795499946.1885736,
-      "date": "2026-11-24",
-      "title": "Армия России ударила по электроподстанции и сухогрузу на Украине",
-      "source": "Ведомости",
-      "original_title": "Армия России ударила по электроподстанции и сухогрузу на Украине",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTI1aTlRZHpWWm5ZWi1peWllaWs5X0wtWDJBV21Rd0Fic3FIT3JqTjRCSndrc0VEXy1UMERIZUFGdHdTam55dFVmNTlKTTl3UHVrSU5VNjFhZVZEOTl2MGEzdTVOYUNabEtwb1JOd0NmN0NKd21CcU1pZUpuR29jdGZ1STNXdw?oc=5",
-      "topic": "Энергетика"
-    },
-    {
-      "id": "2b547352e94619f5da214c81",
-      "ts": 1795499947.0798452,
-      "date": "2026-11-24",
-      "title": "На Алтае при взрыве газа в жилом доме погиб человек",
-      "source": "РБК",
-      "original_title": "На Алтае при взрыве газа в жилом доме погиб человек",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wZFpzMnl6Zlp3VWtaZ1VOelFwVkdrTTlCN2FqREV1enJRWmRFMWZLekNlVk5BM0Y0TS0zaFFfQUVkQWVJUGgzT3YyTEFjOGttV3AxZFZaSm9wTE9WbFpCLUFIeE44ZmdEVFo4Z3BLWi3SAXBBVV95cUxPMGRaczJ5emZad1VrWmdVTnpRcFZHa005QjdhakRFdXpyUVpkRTFmS3pDZVZOQTNGNE0tM2hRX0FFZEFlSVBoM092MkxBYzhrbVdwMWRWWkpvcExPVmxaQi1BSHhOOGZnRFRaOGdwS1ot?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "ffeb548ef9b4472e0f9186ab",
       "ts": 1795500226.1498327,
       "date": "2026-11-24",
@@ -7039,6 +7019,16 @@
       "original_title": "Почему Россия и Украина стали чаще и точнее бить по мостам",
       "link": "https://www.bbc.com/russian/articles/cw622r26mpy8o?at_medium=RSS&at_campaign=rss",
       "topic": "События"
+    },
+    {
+      "id": "fd16c705bf67a3069f385eec",
+      "ts": 1798092225.6817365,
+      "date": "2026-12-24",
+      "title": "В ООН назвали число украинцев со статусом беженца в России",
+      "source": "РБК",
+      "original_title": "В ООН назвали число украинцев со статусом беженца в России",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NdGhncDFYSXBHM2ZwNEdkUTVoLUNmT0ZacHZ3TXFZWllMMURKNUsyQjNnS3VHNXhRYzlmTE52cXlmOTJtWnNBYUU5Um5NaGpDNHpTSXVYeGJudXhPZGxtdVA2blE5dw?oc=5",
+      "topic": "Гуманитарная ситуация"
     }
   ],
   "daily_digest_date": "2026-12-23"
