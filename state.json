@@ -1,26 +1,6 @@
 {
   "posts": [
     {
-      "id": "ed76ddab15bb04422821697e",
-      "ts": 1795500494.6694334,
-      "date": "2026-11-24",
-      "title": "Еврокомиссия отказалась от переговоров с Россией по безопасности",
-      "source": "Ведомости",
-      "original_title": "Еврокомиссия отказалась от переговоров с Россией по безопасности",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlMwMFJzVG5pdmNXMUlPbjNVTFB1dkZIWDgxYVZ4TnNldTZwTmVIdWlST1BfUzhMSEZIaEo3aXVvYzFQOWJvVTNIdnl6WUZhYVlvM3VodmVPam9KWWdlRXBLUHZDTFk0S1pGTlI5ZVBVTTQ2eVEwbFhfZ0lybGQ4elpEbzJIeVRxTUtXeHpB?oc=5",
-      "topic": "Дипломатия"
-    },
-    {
-      "id": "018a6a52a425c6a59e105793",
-      "ts": 1795500762.1443172,
-      "date": "2026-11-24",
-      "title": "Захарова: Еврокомиссия вместо переговоров финансирует террористов",
-      "source": "Ведомости",
-      "original_title": "Захарова: Еврокомиссия вместо переговоров финансирует террористов",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUVFQXNkY2tsRHVKS0RNZVpLUlRyN0lHRGptcU5YeFNTRXNtRlNMeWEwVTN3QTFXanhGVTJqS1pUSnkwSlVwY3ZIVEt6WDY4M25HOGZraXVuNFdQTGVxcHluRko4b2lpNldSRTdaS2RkQXZ3SWRhZmo2enlybm1ycTlFRWZ0QllS?oc=5",
-      "topic": "Дипломатия"
-    },
-    {
       "id": "75ce8df00bad170e7dc43f97",
       "ts": 1795501039.917175,
       "date": "2026-11-24",
@@ -7019,6 +6999,16 @@
       "original_title": "В ООН назвали число украинцев со статусом беженца в России",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NdGhncDFYSXBHM2ZwNEdkUTVoLUNmT0ZacHZ3TXFZWllMMURKNUsyQjNnS3VHNXhRYzlmTE52cXlmOTJtWnNBYUU5Um5NaGpDNHpTSXVYeGJudXhPZGxtdVA2blE5dw?oc=5",
       "topic": "Гуманитарная ситуация"
+    },
+    {
+      "id": "7541e3052607337063792d98",
+      "ts": 1798092787.2799323,
+      "date": "2026-12-24",
+      "title": "Кушнер заявил о работе над обменом 1400 человек между Россией и Украиной",
+      "source": "РБК",
+      "original_title": "Кушнер заявил о работе над обменом 1400 человек между Россией и Украиной",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZWhDalRFak5lTVNRdHJJTC14ZDY1RU9CSWhGMzhPNWFoOHE5LUdVQmtadjlmNTlaSURLUlBRaVBYYW5lSDlmLUJSZ3N3RnZJMGtiRkFpTUxsVzlQV0xZdl8xc21fM3Y0TkVKNjdBNzfSAXtBVV95cUxPb0Mya0JOV0EwWWNaS0hVUDM0Y1VXMi1mZmZFNzlrUnpOMUg1RHFSMGdFV0d1R1FSZG9GT3BXb1p0R2dQNXdQbU1MbWVFeHMwZEo2QzBuMWtjV3RVQzhfeUtTcldvOXFHVVIzX3ExWllob3BRVUpOODYxTHc?oc=5",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-23"
