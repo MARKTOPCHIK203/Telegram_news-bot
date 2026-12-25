@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "66ea094286f6ee52444b225c",
-      "ts": 1795600353.5668828,
-      "date": "2026-11-25",
-      "title": "Что Трамп рассказал о помиловании Хуанга и окончании конфликта на Украине",
-      "source": "Ведомости",
-      "original_title": "Что Трамп рассказал о помиловании Хуанга и окончании конфликта на Украине",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnNCZzZWMmVLaXAwS3dFOVhBZTVsc3dDWFBVSmJhVi13TlJhdTlqVmcwRndIVVVKbHRjeDhvOFQyZDB0cURPbEpkM1cxOVNqX05QVHYzd2dqQ2U1MXVVVUI3Tk93Y21MNExPSTl5Qk8zaTdUNnhQdGlxd1hvVE8wdzJ2RndkU1h2cVJ0dnhB?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "cc10ae6133571535de04e963",
       "ts": 1795600889.5018616,
       "date": "2026-11-25",
@@ -6408,6 +6398,16 @@
       "source": "РБК",
       "original_title": "Минобороны заявило, что ответило на нарушения перемирия со стороны ВСУ",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RTFZWWEFhdmlTMTFRLXpIUTFxMjhTcl9heWpXOUpCblpJLUowWUthMXM3SFRVT2t3NUlJOHMtbERZQllBWkIycExyTVlEWUota3lNM1djZEhRNGU2T3Z5STMzdjNkUTFoTTY2RC04WnpfV3RUaUMyatIBcEFVX3lxTFA4Ul9SNVFVNEpIR0pqT2pWY3YyeEotT1YtQ25zTXU2Qi1pZ1JPNUNFZFMtQm51TmplWmxWdXotN0Z6a0hBQVZsMUFOM3RVRWhPSk9RWFBvbFEwZWR6OHFVd29iYUZ6TFBwUWRuNTZBNkw?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "f66262d410fbb500d051ab24",
+      "ts": 1798192436.9275787,
+      "date": "2026-12-25",
+      "title": "Как Россия пыталась прорваться к Запорожью до перемирия",
+      "source": "BBC News Русская служба",
+      "original_title": "Как Россия пыталась прорваться к Запорожью до перемирия",
+      "link": "https://www.bbc.com/russian/podcasts/p076qqzl/p0pw30j1?at_medium=RSS&at_campaign=rss",
       "topic": "События"
     }
   ],
