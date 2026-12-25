@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "da005e1135434f0e128f1891",
-      "ts": 1795624993.6730065,
-      "date": "2026-11-25",
-      "title": "США и Украина в Абу-Даби получили от РФ подробное описание рамок решения конфликта",
-      "source": "Интерфакс",
-      "original_title": "США и Украина в Абу-Даби получили от РФ подробное описание рамок решения конфликта",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RbUxOT2Nzc25IYUh6dzM3clRhWGxqSVUwUEV5aVhRcHc0MFQwMmx4bVNNeEs5YzNJWmYwUkR4a1llNWpuUXZKWW42YjZMV03SAUtBVV95cUxNOWJQOW5MU3pIN3NvdVdhc2FtNFZEeTdJVXpvUi0xUC1BRmFsOTg5dHZEQlI4MDdIWTFDdDNGQkVsSWU2QjZQeXh3cFU?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "74b07c5edb404fe48d2980c0",
       "ts": 1795625807.6662629,
       "date": "2026-11-25",
@@ -6119,6 +6109,16 @@
       "original_title": "Песков сообщил, что в России до конца года не ждут переговорщиков из США",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RFZBVzhhVXdBbWw1VFl1RVdUSVRhdXAwQzRkMVBaNHF1a1FRakotVUxEaWpjbGhLZ1d1d0VVRTdKeGg4STgxOU0ycEdMekVOMnFoOEVmNjRhVUxpVmRtLVRaM1h6UdIBcEFVX3lxTFBXZ3BmWEZMWGxXbU1ZcXpiOFlUWnBvQVc4UzFLSzBOc05BZmphY0tScGFCeFFrSGwzQ2FaSV94OFp5RzRNWkcyWGNnZjFRcGc1TDdTM0V4N2s5Ukh5ejR1eVByYW1Lek5sRElYMEJMNnk?oc=5",
       "topic": "Дипломатия"
+    },
+    {
+      "id": "bfd2a71255fdf0a271831000",
+      "ts": 1798217040.4701982,
+      "date": "2026-12-25",
+      "title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
+      "source": "BBC News Русская служба",
+      "original_title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
+      "link": "https://www.bbc.com/russian/articles/cqn77rr4l8m1o?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
     }
   ],
   "daily_digest_date": "2026-12-25"
