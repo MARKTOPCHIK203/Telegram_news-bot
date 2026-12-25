@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "b9d906aa7339abb82bfa96fe",
-      "ts": 1795597941.266058,
-      "date": "2026-11-25",
-      "title": "Эстония исключила использование своей территории для ударов по России",
-      "source": "РБК",
-      "original_title": "Эстония исключила использование своей территории для ударов по России",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xc1E2X3EwVUlBSzVQdnZHeG03VkdsdkczVHRMNXZmT3RXbzdlTVp0UW9kakxwWGROSmtGVmFibWU2Z0cwVWFyTWcxT05veFR6V2ktYVotUjlBeGVoWlpaTjRpekNVRERCWEFObVEwN3bSAXtBVV95cUxNQ1Y1RHppeF9sa0stdTRETXBwcGxyYjFNYmdQZjJ3S0NDSHhlRHFnR3c1cFRiRDNORjNIaklveDE3cnRHcUNHamJ1bHQ0TnBZZ1RVbkRQQTVlc1A0d014R3N6S2F0RjZVa1d6MDhjcTg0dm1DX3FsT2wyZEU?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "a4bb4e7478b25ddca87ecb96",
       "ts": 1795598205.07591,
       "date": "2026-11-25",
@@ -6438,6 +6428,16 @@
       "source": "BBC News Русская служба",
       "original_title": "В тени взрыва в Бариче и на фоне арестов чиновников: чего ждать от президентских выборов в Сербии",
       "link": "https://www.bbc.com/russian/articles/c68xxp52qxrwo?at_medium=RSS&at_campaign=rss",
+      "topic": "События"
+    },
+    {
+      "id": "262976fb7fc9bec4fd3be3be",
+      "ts": 1798190214.3206658,
+      "date": "2026-12-25",
+      "title": "Минобороны сообщило о 3210 нарушениях перемирия со стороны Украины",
+      "source": "РБК",
+      "original_title": "Минобороны сообщило о 3210 нарушениях перемирия со стороны Украины",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNdzBQU1ptM1BkTEhlSTc0cDdYclpFa1RxWjA4WlVpbHUwV1NaQWlkSk9jMVNWdFV4Und0Q0lWLW5kRmo0X2Fld0x4VTFUVk1kRUJlbTNKRUU4ZUJoTnBKZUdlMWRkQmU4ZzBGSWJ6WXbSAXtBVV95cUxNWWdnSmtjZWgyMUlMZVJDSlR0VDN5TS1sczcyR0xXQWFYSG5PNUNwMkhhTW9EWkRfODAycU1sVl9oRU9BSmhTekVhM1pvVEhQTWpScjRMdEdzTTc0a3VaRUNfODdJVzlHYnU5TWxFaXUwdFoxWUhKUnhpWUk?oc=5",
       "topic": "События"
     }
   ],
