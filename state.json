@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "401c56c892a47eec4bc3a627",
-      "ts": 1795597143.4007854,
-      "date": "2026-11-25",
-      "title": "ВСУ убили человека и нарушили работу школ в регионе РФ: карта атак дронов 25 ноября",
-      "source": "URA.RU",
-      "original_title": "ВСУ убили человека и нарушили работу школ в регионе РФ: карта атак дронов 25 ноября",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90bnpWcG1rdVJCOXVId3pCLUFBUHpGUmhjbTJzdWVFVzRrazgzVUxEcFd4RjNGZGppRXZONGRISk9idjZPZ3JxMWh3cDg?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "b9d906aa7339abb82bfa96fe",
       "ts": 1795597941.266058,
       "date": "2026-11-25",
@@ -6451,5 +6441,5 @@
       "topic": "События"
     }
   ],
-  "daily_digest_date": "2026-12-24"
+  "daily_digest_date": "2026-12-25"
 }
