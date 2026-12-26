@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "d9c866977bda28d826a2626e",
-      "ts": 1795697293.701137,
-      "date": "2026-11-26",
-      "title": "Переписанные смерти. Как в России манипулируют данными об умерших",
-      "source": "BBC News Русская служба",
-      "original_title": "Переписанные смерти. Как в России манипулируют данными об умерших",
-      "link": "https://www.bbc.com/russian/articles/cx24ezpydnzeo?at_medium=RSS&at_campaign=rss",
-      "topic": "События"
-    },
-    {
       "id": "b546dc9d7d465d2aa5753d22",
       "ts": 1795705880.9104958,
       "date": "2026-11-26",
@@ -5648,6 +5638,16 @@
       "source": "РБК",
       "original_title": "В Пермском крае отразили массированную атаку беспилотников ВСУ",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZdGQtU0xnaWxxQmVQeUFaMDEydW9UbnZpWTNxR09FejNBTG1veWQ0YnY4YTdlOXNJZFh0ajRIRm54RlpoSG1aR09XQmxMUF8tRmJ2NWk5TlZkQ3ZNWkRXd0g5STRKUQ?oc=5",
+      "topic": "События"
+    },
+    {
+      "id": "f41b56395e5ee8b9b3b2b9cc",
+      "ts": 1798289428.3100717,
+      "date": "2026-12-26",
+      "title": "BFM рассказал об испытании для «самой востребованной ракеты в мире»",
+      "source": "РБК",
+      "original_title": "BFM рассказал об испытании для «самой востребованной ракеты в мире»",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemR3MWVrVHo1VjJ0bGZKMy1QUmUydkhNSXRkZ01nbnJ0bEpLTHdyUXdWbWtGcnBMcFlfang1SGhBUFVSU29CSTdJNXN5aG1DSzctb0NjdXBVRHl3VjBHa0NvNTBmMHpQVXROcGlGX3RIZlk5cUNBMFhEdFVwTGluNnlXONIBe0FVX3lxTE5ncUk3U3A1V0F2dlpfMF9SY2w1dFkwWW5lNEY0S1BCNVdGeFVPbU1EZ2tkdEFKY1NrYlpRLThZWEo4T3cyRVNFLWVKYUg1dmlZeVFya01iblJ6UDNrWGp2N1cxXzNmSDIwdDhQVVVjU0MtWjctMVYtRnNRcw?oc=5",
       "topic": "События"
     }
   ],
