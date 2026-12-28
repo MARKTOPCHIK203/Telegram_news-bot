@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "d1d1510dd4a405065a558019",
-      "ts": 1795832660.1532173,
-      "date": "2026-11-28",
-      "title": "Число сбитых на подлете к Москве дронов почти достигло 70",
-      "source": "РБК",
-      "original_title": "Число сбитых на подлете к Москве дронов почти достигло 70",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40bWpJUjRteVd2cVJrUGQ4ZVcyVDlTVFp5Umo4aGd2Rm1zYy01enNSRVZ2enhXS2ZLb2U3eGU0QnJ1d2c0XzlHdFF1cy05cUpmSGxmQ0F3MUVGMU16SVB4S2lrOXZudw?oc=5",
-      "topic": "События"
-    },
-    {
       "id": "2dc121d0cdf853b3d9a68490",
       "ts": 1795842504.9782546,
       "date": "2026-11-28",
@@ -5579,6 +5569,16 @@
       "original_title": "Фицо связал продолжение конфликта на Украине с «выгодой бизнесу» в ЕС",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpajloRUJ1TjI5UkpjMW9fRFVmM0V3N1p0ZGRzZUgtZ3JIQ1RiRlFCR1pQcTMzNEdEY1BQSGk0LWJSNmdLRnZGbVQ0QkNreDlZLVMwZUNZc1JOTENHN3lvOEZ3ZkhkQdIBcEFVX3lxTE1vRlRUQnYzbVhIeDI5SUZ6SUZJaXFCaE1JeFlIb2RZSjgzZ1BXVjBIelJ5ZGlsS1RUSURWSFVscFRvM3EwaG1SV0ZkTURzZVpXX1FLYTJFYTJNbjFQTFFtbHhsTFFRRjRSanVBSUI5MVY?oc=5",
       "topic": "События"
+    },
+    {
+      "id": "5ffe0e4886444e29bd74e4d9",
+      "ts": 1798428307.0966423,
+      "date": "2026-12-28",
+      "title": "Посольство России сообщило о предупреждениях Парижу из-за помощи ВСУ",
+      "source": "РБК",
+      "original_title": "Посольство России сообщило о предупреждениях Парижу из-за помощи ВСУ",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PN0djOUxSZnRJeklKQkI1WExCbGVkeFlOaHhuWFFGZFZIdU1iYW4yVXA4UTRmVFdxLVhQSDhGY1hlMklRcC1PMnJrYkhnSjB3aWpOczV6Q0l1NEVvVzFPb00yUTRnZ9IBcEFVX3lxTFBldlMwejdhNE80RWd0dkdzM2VUMm5PRkhuSTI5aXJZQjZGdW1UblFydzlmekc0SkNrdHVOQU9MMTMzN2pXVFd5ZS1IaFBqMnk4UkdQM1EyLVRlOWxQNXVTbUF6UndFRkhpR1h2TmQ1b2U?oc=5",
+      "topic": "Международные события"
     }
   ],
   "daily_digest_date": "2026-12-27"
