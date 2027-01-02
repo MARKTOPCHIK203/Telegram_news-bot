@@ -144,6 +144,10 @@ def eligible(entry, allowed_sources, now):
         category = "Международные события"
     side = ("Российская сторона" if any(x in lower for x in RUSSIAN_SIDE)
             else "Украинская сторона" if any(x in lower for x in UKRAINIAN_SIDE)
+            else "Израильская сторона" if any(x in lower for x in ("израил", "израильск", "нетаньяху"))
+            else "Иранская сторона" if any(x in lower for x in ("иран", "тегеран", "иранск"))
+            else "Ливанская сторона" if any(x in lower for x in ("ливан", "хезбол"))
+            else "США" if any(x in lower for x in ("сша", "вашингтон", "трамп", "пентагон"))
             else "")
     return dict(title=title, source=source, link=link, published=ts,
                 category=category, side=side, region=region,
@@ -220,20 +224,21 @@ def render_digest(items, now=None):
     parts.extend(("", "🗺 <b>Региональный контекст</b>"))
     if regions:
         parts.append("В отобранных публикациях упоминаются: " +
-                     ", ".join(html.escape(r) for r in regions[:5]) +
-                     ". Это не сведения об изменениях линии фронта.")
+                     ", ".join(html.escape(r) for r in regions[:8]) +
+                     ". Это общие темы публикаций, а не оперативные сведения о позициях войск.")
     else:
         parts.append("В доступной подборке недостаточно сведений для регионального обзора.")
 
     parts.extend(("", "🧭 <b>Заявления сторон в публикациях</b>"))
-    for side in ("Российская сторона", "Украинская сторона"):
+    for side in (
+        "Российская сторона", "Украинская сторона",
+        "Израильская сторона", "Иранская сторона", "Ливанская сторона", "США",
+    ):
         match = next((x for x in items if x["side"] == side), None)
         if match:
             title = html.escape(quality.without_links(match["title"])[:150])
             source = html.escape(quality.without_links(match["source"])[:55])
             parts.append(f'• {side}: {title} — по сообщению {source}')
-        else:
-            parts.append(f"• {side}: в разрешённых источниках недостаточно сведений.")
     # Objective, non-generative conclusion grounded solely in selected items.
     categories = (
         ("Публичные заявления о военной обстановке", "общие заявления ведомств"),
