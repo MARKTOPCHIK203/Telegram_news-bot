@@ -144,10 +144,10 @@ def eligible(entry, allowed_sources, now):
         category = "Международные события"
     side = ("Российская сторона" if any(x in lower for x in RUSSIAN_SIDE)
             else "Украинская сторона" if any(x in lower for x in UKRAINIAN_SIDE)
-            else "Израильская сторона" if any(x in lower for x in ("израил", "израильск", "нетаньяху"))
-            else "Иранская сторона" if any(x in lower for x in ("иран", "тегеран", "иранск"))
-            else "Ливанская сторона" if any(x in lower for x in ("ливан", "хезбол"))
-            else "США" if any(x in lower for x in ("сша", "вашингтон", "трамп", "пентагон"))
+            else "Израильская сторона" if any(x in lower for x in ("израиль заявил", "израиль сообщил", "израильские власти", "мид израиля", "нетаньяху заявил"))
+            else "Иранская сторона" if any(x in lower for x in ("иран заявил", "иран сообщил", "иранские власти", "мид ирана", "тегеран заявил"))
+            else "Ливанская сторона" if any(x in lower for x in ("ливан заявил", "ливанские власти", "хезболла заявила"))
+            else "США" if any(x in lower for x in ("сша заявили", "сша сообщили", "вашингтон заявил", "трамп заявил", "пентагон сообщил"))
             else "")
     return dict(title=title, source=source, link=link, published=ts,
                 category=category, side=side, region=region,
@@ -254,7 +254,7 @@ def render_digest(items, now=None):
     ]
     sides_present = {x["side"] for x in items if x["side"]}
     comparison = (
-        "Есть сообщения о публичных позициях обеих сторон; это не означает "
+        "Есть сообщения о публичных позициях нескольких участников; это не означает "
         "независимого подтверждения их заявлений."
         if len(sides_present) == 2 else
         "Подборка не отражает заявления обеих сторон в равной мере."
