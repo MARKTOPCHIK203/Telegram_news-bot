@@ -106,6 +106,25 @@ class DailyDigestTests(unittest.TestCase):
         self.assertIn("Подборка не отражает заявления обеих сторон", text)
         self.assertIn("независимой проверкой фактов", text)
 
+    def test_middle_east_public_news_is_included(self):
+        now = self.ts(12, 5)
+        entries = [
+            self.entry("Израиль и Иран обсуждают дипломатические контакты", "Reuters", now - 60),
+            self.entry("В Ливане обсуждают гуманитарную ситуацию", "ТАСС", now - 90),
+            self.entry("В Сирии сообщили об общей обстановке", "BBC News", now - 120),
+            self.entry("В Йемене обсуждают международные переговоры", "Интерфакс", now - 150),
+            self.entry("Израильские войска переместились к конкретному населённому пункту", "Reuters", now - 180),
+        ]
+        items = select_digest_stories(
+            entries, ["Reuters", "ТАСС", "BBC", "Интерфакс"], now
+        )
+        self.assertGreaterEqual(len(items), 3)
+        self.assertTrue(any(item["region"] == "Израиль и Иран" for item in items))
+        self.assertTrue(any(item["region"] == "Ливан" for item in items))
+        rendered = render_digest(items, now)
+        self.assertIn("Ближний Восток", rendered)
+        self.assertNotIn("переместились", rendered)
+
     def test_no_sources_no_invented_report(self):
         self.assertIsNone(render_digest([]))
 
